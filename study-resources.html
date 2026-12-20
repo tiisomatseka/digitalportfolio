@@ -1,0 +1,926 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Study tips, learning strategies and resources for Tiiso Dwayne Matseka, a Business Intelligence and Data Analytics student.">
+  <title>Study Resources | Tiiso Dwayne Matseka</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #111315;
+      --surface: #1a1d20;
+      --surface-light: #22272b;
+      --text: #f4f1e9;
+      --muted: #a4aaa9;
+      --orange: #f28b45;
+      --blue: #8bb8d8;
+      --border: rgba(255,255,255,.1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    button { font-family: inherit; }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    nav {
+      border-bottom: 1px solid var(--border);
+      background: rgba(17,19,21,.96);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -1px;
+      white-space: nowrap;
+    }
+
+    .logo span { color: var(--orange); }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 12px;
+      transition: .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--orange); }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+
+    .hero {
+      padding: 100px 0 75px;
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: var(--orange);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(43px, 7vw, 78px);
+      letter-spacing: -3px;
+      margin-bottom: 23px;
+    }
+
+    h1 span { color: var(--orange); }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 16px;
+    }
+
+    .hero-meta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .tag {
+      padding: 8px 13px;
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .section { padding: 65px 0; }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 25px;
+      margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      letter-spacing: -1.5px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 13px;
+      max-width: 400px;
+    }
+
+    .study-intro {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      padding: 35px;
+      display: grid;
+      grid-template-columns: 1.3fr .7fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .study-intro h2 {
+      font-size: 29px;
+      margin-bottom: 15px;
+    }
+
+    .study-intro p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .quote {
+      padding: 25px;
+      background: var(--surface-light);
+      border-left: 3px solid var(--orange);
+      border-radius: 0 12px 12px 0;
+    }
+
+    .quote p {
+      color: var(--text);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 19px;
+      font-weight: 600;
+    }
+
+    .quote span {
+      display: block;
+      margin-top: 13px;
+      color: var(--orange);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .tip-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 25px;
+      transition: .25s;
+    }
+
+    .tip-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(242,139,69,.5);
+    }
+
+    .tip-number {
+      color: var(--orange);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .tip-card h3 {
+      font-size: 19px;
+      margin-bottom: 11px;
+    }
+
+    .tip-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .resource-card {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 22px;
+      transition: .2s;
+    }
+
+    .resource-card:hover {
+      border-color: var(--orange);
+      transform: translateY(-2px);
+    }
+
+    .resource-card h3 {
+      font-size: 17px;
+      margin-bottom: 6px;
+    }
+
+    .resource-card p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .resource-card .arrow {
+      color: var(--orange);
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .resource-type {
+      color: var(--blue);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .tool-card {
+      background: var(--surface-light);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .tool-card h3 {
+      font-size: 17px;
+      margin-bottom: 9px;
+    }
+
+    .tool-card p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .study-panel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 28px;
+    }
+
+    .panel h3 {
+      font-size: 22px;
+      margin-bottom: 9px;
+    }
+
+    .panel > p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 22px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .check-item input {
+      accent-color: var(--orange);
+      width: 17px;
+      height: 17px;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    .progress-track {
+      height: 7px;
+      background: var(--surface-light);
+      border-radius: 20px;
+      overflow: hidden;
+      margin-top: 18px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0;
+      background: var(--orange);
+      transition: width .25s;
+    }
+
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 9px;
+    }
+
+    .timer-display {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(44px, 7vw, 62px);
+      font-weight: 700;
+      letter-spacing: -2px;
+      margin: 25px 0;
+      color: var(--orange);
+      text-align: center;
+    }
+
+    .timer-controls {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 11px 17px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--orange);
+      color: #17191a;
+      font-weight: 700;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .timer-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 17px;
+    }
+
+    .closing {
+      background: var(--surface-light);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .closing h2 {
+      font-size: clamp(27px, 4vw, 40px);
+      margin-bottom: 15px;
+    }
+
+    .closing p {
+      max-width: 650px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .closing a {
+      display: inline-block;
+      margin-top: 23px;
+      background: var(--orange);
+      color: #17191a;
+      padding: 13px 20px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 70px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    @media(max-width: 900px) {
+      .tips-grid { grid-template-columns: repeat(2, 1fr); }
+      .tools-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media(max-width: 760px) {
+      .menu-toggle { display: block; }
+
+      .nav-inner {
+        flex-wrap: wrap;
+        padding: 17px 0;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 13px;
+        padding: 12px 0;
+      }
+
+      .nav-links.open { display: flex; }
+
+      .hero { padding-top: 70px; }
+      .study-intro, .study-panel { grid-template-columns: 1fr; }
+      .resource-grid { grid-template-columns: 1fr; }
+      .section-heading { display: block; }
+      .section-heading p { margin-top: 12px; }
+    }
+
+    @media(max-width: 520px) {
+      .tips-grid, .tools-grid { grid-template-columns: 1fr; }
+      .study-intro, .panel, .closing { padding: 23px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">TIISO<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="cv.html">CV</a>
+      <a href="learning-journey.html">Learning Journey</a>
+      <a href="group-reflection.html">Group Reflection</a>
+      <a href="skills-projects.html">Skills & Projects</a>
+      <a href="application-letter.html">Application Letter</a>
+      <a href="professional-email.html">Professional Email</a>
+      <a href="study-resources.html" class="active">Study Resources</a>
+    </div>
+  </div>
+</nav>
+
+<header class="container hero">
+  <div class="eyebrow">Growth · Discipline · Knowledge</div>
+
+  <h1>Learn better.<br>Think <span>bigger.</span></h1>
+
+  <p>
+    Learning is not only about passing examinations. It is about building
+    understanding, developing useful skills and preparing to solve real-world
+    problems. This page brings together study strategies and learning
+    resources that support my journey in Business Intelligence and Data Analytics.
+  </p>
+
+  <div class="hero-meta">
+    <span class="tag">Business Intelligence</span>
+    <span class="tag">Data Analytics</span>
+    <span class="tag">Continuous Learning</span>
+  </div>
+</header>
+
+<main>
+
+  <section class="container section">
+    <div class="study-intro">
+      <div>
+        <div class="eyebrow">My learning philosophy</div>
+        <h2>Understanding matters more than memorising.</h2>
+        <p>
+          As a BIDA student, I am learning to approach problems with curiosity,
+          patience and logical thinking. I believe the strongest way to learn
+          is to understand the concepts, practise them and apply them to
+          practical situations. Mistakes are part of the process, and
+          consistency is what turns knowledge into ability.
+        </p>
+      </div>
+
+      <div class="quote">
+        <p>"Small improvements, repeated consistently, create meaningful progress."</p>
+        <span>A principle I want to live by</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">01 / Study strategies</div>
+        <h2>Study smarter.</h2>
+      </div>
+      <p>Practical habits that can make learning more organised, focused and effective.</p>
+    </div>
+
+    <div class="tips-grid">
+      <article class="tip-card">
+        <div class="tip-number">TIP 01</div>
+        <h3>Plan your study time</h3>
+        <p>
+          Create a realistic weekly timetable. Break large topics into smaller
+          tasks and give each subject dedicated attention.
+        </p>
+      </article>
+
+      <article class="tip-card">
+        <div class="tip-number">TIP 02</div>
+        <h3>Practise actively</h3>
+        <p>
+          Instead of only rereading notes, solve questions, write explanations
+          from memory and practise concepts without looking at the answers.
+        </p>
+      </article>
+
+      <article class="tip-card">
+        <div class="tip-number">TIP 03</div>
+        <h3>Learn by doing</h3>
+        <p>
+          Practise SQL queries, build small spreadsheets and explore data.
+          Applying concepts helps connect theory with practical skills.
+        </p>
+      </article>
+
+      <article class="tip-card">
+        <div class="tip-number">TIP 04</div>
+        <h3>Break down difficult topics</h3>
+        <p>
+          Start with the basics, identify what you do not understand and
+          work through each step before moving to more advanced material.
+        </p>
+      </article>
+
+      <article class="tip-card">
+        <div class="tip-number">TIP 05</div>
+        <h3>Teach what you learn</h3>
+        <p>
+          Explain a concept in your own words as if teaching someone else.
+          This helps reveal gaps in your understanding.
+        </p>
+      </article>
+
+      <article class="tip-card">
+        <div class="tip-number">TIP 06</div>
+        <h3>Rest and stay consistent</h3>
+        <p>
+          Take breaks, get enough sleep and return to your work regularly.
+          Sustainable effort is more useful than last-minute cramming.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">02 / Learning resources</div>
+        <h2>Tools for growth.</h2>
+      </div>
+      <p>Useful platforms for strengthening technical knowledge and exploring data-related concepts.</p>
+    </div>
+
+    <div class="resource-grid">
+
+      <a class="resource-card" href="https://www.w3schools.com/sql/" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="resource-type">SQL learning</div>
+          <h3>W3Schools SQL</h3>
+          <p>Learn SQL fundamentals, practise queries and understand database concepts.</p>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="resource-card" href="https://www.python.org/about/gettingstarted/" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="resource-type">Programming</div>
+          <h3>Python Getting Started</h3>
+          <p>Explore Python and build a foundation in programming and problem-solving.</p>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="resource-card" href="https://learn.microsoft.com/en-us/training/powerplatform/power-bi" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="resource-type">Data visualisation</div>
+          <h3>Microsoft Learn – Power BI</h3>
+          <p>Explore guided learning paths for data modelling, reports and dashboards.</p>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="resource-card" href="https://support.microsoft.com/excel" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="resource-type">Spreadsheets</div>
+          <h3>Microsoft Excel Support</h3>
+          <p>Find Excel tutorials and guidance on formulas, functions and data organisation.</p>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="resource-card" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="resource-type">General learning</div>
+          <h3>Khan Academy</h3>
+          <p>Strengthen mathematics, statistics and other academic foundations.</p>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="resource-card" href="https://www.kaggle.com/learn" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="resource-type">Data practice</div>
+          <h3>Kaggle Learn</h3>
+          <p>Explore practical introductory lessons in Python, data visualisation and more.</p>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">03 / My technical toolkit</div>
+        <h2>Skills I am developing.</h2>
+      </div>
+      <p>These are important tools in my Business Intelligence and Data Analytics learning journey.</p>
+    </div>
+
+    <div class="tools-grid">
+      <div class="tool-card">
+        <h3>SQL</h3>
+        <p>Working with databases, retrieving information and writing queries.</p>
+      </div>
+
+      <div class="tool-card">
+        <h3>Python</h3>
+        <p>Developing programming and analytical problem-solving skills.</p>
+      </div>
+
+      <div class="tool-card">
+        <h3>Excel</h3>
+        <p>Organising information, using formulas and analysing data.</p>
+      </div>
+
+      <div class="tool-card">
+        <h3>Power BI</h3>
+        <p>Exploring data visualisation, reports and interactive dashboards.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">04 / Put it into practice</div>
+        <h2>My study workspace.</h2>
+      </div>
+      <p>Use these simple interactive tools to organise a study session.</p>
+    </div>
+
+    <div class="study-panel">
+
+      <div class="panel">
+        <h3>Study session checklist</h3>
+        <p>Tick off each task as you complete it.</p>
+
+        <label class="check-item">
+          <input type="checkbox" class="study-check">
+          Review the topic and learning objectives.
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" class="study-check">
+          Read notes and identify difficult concepts.
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" class="study-check">
+          Practise questions or exercises.
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" class="study-check">
+          Summarise what I have learned.
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" class="study-check">
+          Identify what I need to revise next.
+        </label>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="progress-label">
+          <span id="progressText">0 of 5 tasks completed</span>
+          <span id="progressPercent">0%</span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Focus timer</h3>
+        <p>Try a 25-minute focused study session followed by a short break.</p>
+
+        <div class="timer-display" id="timerDisplay">25:00</div>
+
+        <div class="timer-controls">
+          <button class="btn" id="startTimer">Start</button>
+          <button class="btn btn-outline" id="pauseTimer">Pause</button>
+          <button class="btn btn-outline" id="resetTimer">Reset</button>
+        </div>
+
+        <p class="timer-note" id="timerStatus" aria-live="polite">
+          Ready when you are. Put distractions aside and focus.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="closing">
+      <div class="eyebrow">The journey continues</div>
+      <h2>Knowledge creates possibilities.</h2>
+      <p>
+        My goal is to keep learning, improve my technical abilities and
+        develop the confidence to apply what I know to real-world challenges.
+        I understand that growth takes time, but every lesson and every
+        challenge is an opportunity to become better.
+      </p>
+      <a href="index.html">Back to My Portfolio ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Tiiso Dwayne Matseka</span>
+    <span>Learning today. Building tomorrow.</span>
+  </div>
+</footer>
+
+<script>
+  // Mobile navigation
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Study checklist progress
+  const checkboxes = document.querySelectorAll('.study-check');
+  const progressFill = document.getElementById('progressFill');
+  const progressText = document.getElementById('progressText');
+  const progressPercent = document.getElementById('progressPercent');
+
+  function updateProgress() {
+    const completed = document.querySelectorAll('.study-check:checked').length;
+    const total = checkboxes.length;
+    const percentage = Math.round((completed / total) * 100);
+
+    progressFill.style.width = percentage + '%';
+    progressText.textContent = completed + ' of ' + total + ' tasks completed';
+    progressPercent.textContent = percentage + '%';
+  }
+
+  checkboxes.forEach(checkbox => {
+    checkbox.addEventListener('change', updateProgress);
+  });
+
+  // Focus timer
+  let remainingSeconds = 25 * 60;
+  let timerInterval = null;
+
+  const timerDisplay = document.getElementById('timerDisplay');
+  const timerStatus = document.getElementById('timerStatus');
+
+  function displayTime() {
+    const minutes = Math.floor(remainingSeconds / 60);
+    const seconds = remainingSeconds % 60;
+
+    timerDisplay.textContent =
+      String(minutes).padStart(2, '0') + ':' +
+      String(seconds).padStart(2, '0');
+  }
+
+  document.getElementById('startTimer').addEventListener('click', () => {
+    if (timerInterval !== null) return;
+
+    if (remainingSeconds <= 0) {
+      timerStatus.textContent = 'Session complete. Reset the timer to start again.';
+      return;
+    }
+
+    timerStatus.textContent = 'Focus mode is active. Keep going!';
+
+    timerInterval = setInterval(() => {
+      remainingSeconds--;
+      displayTime();
+
+      if (remainingSeconds <= 0) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+        timerStatus.textContent = 'Great work! Your 25-minute study session is complete.';
+        alert('Study session complete! Take a short break.');
+      }
+    }, 1000);
+  });
+
+  document.getElementById('pauseTimer').addEventListener('click', () => {
+    if (timerInterval !== null) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+      timerStatus.textContent = 'Timer paused. Resume whenever you are ready.';
+    }
+  });
+
+  document.getElementById('resetTimer').addEventListener('click', () => {
+    if (timerInterval !== null) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+    }
+
+    remainingSeconds = 25 * 60;
+    displayTime();
+    timerStatus.textContent = 'Timer reset. Ready for another focused session.';
+  });
+
+  displayTime();
+</script>
+
+</body>
+</html>
