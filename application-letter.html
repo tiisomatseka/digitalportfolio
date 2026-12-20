@@ -1,0 +1,598 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Industrial attachment application letter by Tiiso Dwayne Matseka.">
+  <title>Application Letter | Tiiso Dwayne Matseka</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #111315;
+      --surface: #1a1d20;
+      --text: #f4f1e9;
+      --muted: #a4aaa9;
+      --orange: #f28b45;
+      --blue: #8bb8d8;
+      --border: rgba(255,255,255,.1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    nav {
+      border-bottom: 1px solid var(--border);
+      background: rgba(17,19,21,.96);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -1px;
+      white-space: nowrap;
+    }
+
+    .logo span { color: var(--orange); }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 12px;
+      transition: .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--orange); }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+
+    .hero {
+      padding: 90px 0 55px;
+      max-width: 800px;
+    }
+
+    .eyebrow {
+      color: var(--orange);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      letter-spacing: -3px;
+      margin-bottom: 22px;
+    }
+
+    h1 span { color: var(--orange); }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 16px;
+    }
+
+    .section {
+      padding: 30px 0 100px;
+    }
+
+    .letter-wrap {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .letter {
+      background: #f4f1e9;
+      color: #282b2d;
+      padding: 65px 70px;
+      border-radius: 5px;
+      box-shadow: 0 25px 70px rgba(0,0,0,.3);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .letter-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: flex-start;
+      padding-bottom: 25px;
+      border-bottom: 2px solid #252729;
+      margin-bottom: 30px;
+    }
+
+    .letter-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    .letter-name span { color: #d86d2d; }
+
+    .contact-details {
+      text-align: right;
+      font-size: 11px;
+      color: #656767;
+      line-height: 1.8;
+    }
+
+    .date {
+      margin-bottom: 25px;
+      color: #55595a;
+    }
+
+    .recipient {
+      margin-bottom: 25px;
+    }
+
+    .recipient strong {
+      display: block;
+      color: #252729;
+    }
+
+    .subject {
+      font-weight: 700;
+      margin: 25px 0;
+      color: #252729;
+    }
+
+    .letter p { margin-bottom: 17px; }
+
+    .letter-signature {
+      margin-top: 35px;
+    }
+
+    .letter-signature strong {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 17px;
+      margin-top: 24px;
+    }
+
+    .letter-signature span {
+      display: block;
+      color: #777;
+      font-size: 12px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 25px;
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 9px;
+      padding: 13px 19px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: #17191a;
+    }
+
+    .btn-primary:hover { transform: translateY(-2px); }
+
+    .btn-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .btn-secondary:hover { border-color: var(--orange); }
+
+    .note {
+      margin-top: 25px;
+      padding: 18px 20px;
+      border-left: 3px solid var(--blue);
+      background: rgba(139,184,216,.08);
+      border-radius: 0 9px 9px 0;
+    }
+
+    .note p {
+      color: #c4d5df;
+      font-size: 12px;
+    }
+
+    .next-links {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .next-links a {
+      padding: 13px 17px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .next-links a:hover {
+      color: var(--orange);
+      border-color: var(--orange);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    @media(max-width: 760px) {
+      .menu-toggle { display: block; }
+
+      .nav-inner {
+        flex-wrap: wrap;
+        padding: 17px 0;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 13px;
+        padding: 12px 0;
+      }
+
+      .nav-links.open { display: flex; }
+
+      .hero { padding-top: 65px; }
+
+      .letter { padding: 35px 25px; }
+
+      .letter-header {
+        flex-direction: column;
+      }
+
+      .contact-details { text-align: left; }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 18mm;
+      }
+
+      body {
+        background: white !important;
+        color: #222 !important;
+      }
+
+      nav, footer, .hero, .actions, .note, .next-links {
+        display: none !important;
+      }
+
+      .container, .letter-wrap {
+        width: 100% !important;
+        max-width: none !important;
+      }
+
+      .section { padding: 0 !important; }
+
+      .letter {
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        font-size: 11pt;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">TIISO<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="cv.html">CV</a>
+      <a href="learning-journey.html">Learning Journey</a>
+      <a href="group-reflection.html">Group Reflection</a>
+      <a href="skills-projects.html">Skills & Projects</a>
+      <a href="application-letter.html" class="active">Application Letter</a>
+      <a href="professional-email.html">Professional Email</a>
+      <a href="study-resources.html">Study Resources</a>
+    </div>
+  </div>
+</nav>
+
+<header class="container hero">
+  <div class="eyebrow">Career Development · Industrial Attachment</div>
+  <h1>Opening doors to <span>opportunity.</span></h1>
+  <p>
+    A professional application letter expressing my interest in gaining
+    practical workplace experience in Business Intelligence and Data Analytics.
+  </p>
+</header>
+
+<main class="container section">
+  <div class="letter-wrap">
+
+    <article class="letter">
+
+      <div class="letter-header">
+        <div class="letter-name">TIISO DWAYNE <span>MATSEKA</span></div>
+
+        <div class="contact-details">
+          Gaborone, Botswana<br>
+          +267 78 933 898<br>
+          tiisodwaynematseka@gmail.com
+        </div>
+      </div>
+
+      <div class="date" id="letterDate"></div>
+
+      <div class="recipient">
+        The Human Resources Manager<br>
+        [Organisation Name]<br>
+        Gaborone, Botswana
+      </div>
+
+      <p>Dear Hiring Manager,</p>
+
+      <div class="subject">
+        RE: APPLICATION FOR INDUSTRIAL ATTACHMENT – BUSINESS INTELLIGENCE AND DATA ANALYTICS
+      </div>
+
+      <p>
+        I am writing to express my interest in an industrial attachment
+        opportunity at your organisation. I am currently a first-year
+        Business Intelligence and Data Analytics (BIDA) student at
+        Botswana Accountancy College, under the Botswana School of
+        Business Sciences.
+      </p>
+
+      <p>
+        I am eager to gain practical experience in a professional
+        environment where I can strengthen my understanding of data
+        analysis, business intelligence and the use of technology
+        in solving business problems. I believe that an opportunity
+        within your organisation would allow me to connect the
+        knowledge gained through my studies with real workplace
+        challenges.
+      </p>
+
+      <p>
+        Through my academic journey, I am developing foundational
+        knowledge in SQL, Python, Microsoft Excel and Power BI.
+        I am particularly interested in how data can be organised,
+        interpreted and transformed into meaningful information
+        that supports decision-making.
+      </p>
+
+      <p>
+        I consider myself hardworking, calm, resilient and persistent.
+        My experience representing Botswana in darts, including
+        achievements at the 2023 AUSC Region Games and qualifying
+        for the national team in 2024, has strengthened my discipline,
+        focus and determination to work towards demanding goals.
+      </p>
+
+      <p>
+        I would welcome the opportunity to learn from experienced
+        professionals, contribute where possible and develop the
+        practical skills needed for my future career. I am willing
+        to learn, take responsibility and approach assigned tasks
+        with commitment.
+      </p>
+
+      <p>
+        I have attached my curriculum vitae for your consideration.
+        I would appreciate the opportunity to discuss my application
+        further and provide any additional information required.
+      </p>
+
+      <p>
+        Thank you for your time and consideration. I look forward
+        to the possibility of hearing from you.
+      </p>
+
+      <div class="letter-signature">
+        Yours faithfully,
+
+        <strong>Tiiso Dwayne Matseka</strong>
+        <span>BIDA Student</span>
+        <span>Botswana Accountancy College</span>
+        <span>+267 78 933 898</span>
+        <span>tiisodwaynematseka@gmail.com</span>
+      </div>
+
+    </article>
+
+    <div class="actions">
+      <button class="btn btn-primary" onclick="window.print()">
+        Print / Save as PDF ↗
+      </button>
+      <button class="btn btn-secondary" id="copyLetter">
+        Copy Letter
+      </button>
+    </div>
+
+    <div class="note">
+      <p>
+        Before submitting this letter, replace [Organisation Name]
+        with the actual organisation you are applying to. Confirm
+        the recipient's name and update the date if necessary.
+        Save or print the letter as a PDF before attaching it to
+        an application email.
+      </p>
+    </div>
+
+    <div class="next-links">
+      <a href="cv.html">← View CV</a>
+      <a href="professional-email.html">Professional Email →</a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Tiiso Dwayne Matseka</span>
+    <span>Prepared for professional opportunities.</span>
+  </div>
+</footer>
+
+<script>
+  // Mobile navigation
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+
+  // Current date
+  const today = new Date();
+
+  document.getElementById('letterDate').textContent =
+    today.toLocaleDateString('en-GB', {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric'
+    });
+
+  document.getElementById('year').textContent = today.getFullYear();
+
+  // Copy application letter
+  document.getElementById('copyLetter').addEventListener('click', async () => {
+    const letterText = `
+TIISO DWAYNE MATSEKA
+Gaborone, Botswana
++267 78 933 898
+tiisodwaynematseka@gmail.com
+
+${document.getElementById('letterDate').textContent}
+
+The Human Resources Manager
+[Organisation Name]
+Gaborone, Botswana
+
+Dear Hiring Manager,
+
+RE: APPLICATION FOR INDUSTRIAL ATTACHMENT – BUSINESS INTELLIGENCE AND DATA ANALYTICS
+
+I am writing to express my interest in an industrial attachment opportunity at your organisation. I am currently a first-year Business Intelligence and Data Analytics (BIDA) student at Botswana Accountancy College, under the Botswana School of Business Sciences.
+
+I am eager to gain practical experience in a professional environment where I can strengthen my understanding of data analysis, business intelligence and the use of technology in solving business problems. I believe that an opportunity within your organisation would allow me to connect the knowledge gained through my studies with real workplace challenges.
+
+Through my academic journey, I am developing foundational knowledge in SQL, Python, Microsoft Excel and Power BI. I am particularly interested in how data can be organised, interpreted and transformed into meaningful information that supports decision-making.
+
+I consider myself hardworking, calm, resilient and persistent. My experience representing Botswana in darts, including achievements at the 2023 AUSC Region Games and qualifying for the national team in 2024, has strengthened my discipline, focus and determination to work towards demanding goals.
+
+I would welcome the opportunity to learn from experienced professionals, contribute where possible and develop the practical skills needed for my future career. I am willing to learn, take responsibility and approach assigned tasks with commitment.
+
+I have attached my curriculum vitae for your consideration. I would appreciate the opportunity to discuss my application further and provide any additional information required.
+
+Thank you for your time and consideration. I look forward to the possibility of hearing from you.
+
+Yours faithfully,
+
+Tiiso Dwayne Matseka
+BIDA Student
+Botswana Accountancy College
++267 78 933 898
+tiisodwaynematseka@gmail.com
+    `.trim();
+
+    const button = document.getElementById('copyLetter');
+
+    try {
+      await navigator.clipboard.writeText(letterText);
+      button.textContent = 'Copied Successfully ✓';
+    } catch (error) {
+      const textArea = document.createElement('textarea');
+      textArea.value = letterText;
+      document.body.appendChild(textArea);
+      textArea.select();
+      document.execCommand('copy');
+      textArea.remove();
+      button.textContent = 'Copied ✓';
+    }
+
+    setTimeout(() => {
+      button.textContent = 'Copy Letter';
+    }, 2200);
+  });
+</script>
+
+</body>
+</html>
