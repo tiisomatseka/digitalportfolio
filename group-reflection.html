@@ -1,0 +1,1565 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tiiso Dwayne Matseka's reflection on teamwork using Tuckman's five stages of group development.">
+<meta name="author" content="Tiiso Dwayne Matseka">
+<meta name="theme-color" content="#17191d">
+
+<title>Group Work Reflection | Tiiso Dwayne Matseka</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL
+========================= */
+
+:root {
+    --dark: #17191d;
+    --dark-soft: #24272d;
+    --orange: #ff7043;
+    --light: #f3f0e9;
+    --white: #ffffff;
+    --grey: #85878e;
+    --border: #e6e2da;
+    --heading: 'Space Grotesk', sans-serif;
+    --body: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+    font-family: var(--body);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    background: var(--dark);
+    color: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--heading);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-links a {
+    color: #c5c6cb;
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--orange);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    background: var(--dark);
+    color: white;
+    padding: 90px 0 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "TEAM";
+    position: absolute;
+    right: -15px;
+    bottom: -70px;
+    font-family: var(--heading);
+    font-size: 190px;
+    font-weight: 800;
+    color: rgba(255,255,255,0.035);
+    pointer-events: none;
+}
+
+.eyebrow {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: var(--heading);
+    font-size: clamp(44px, 8vw, 83px);
+    line-height: 1;
+    letter-spacing: -4px;
+    max-width: 850px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-description {
+    max-width: 630px;
+    color: #b9bac0;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 27px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+    position: relative;
+    z-index: 2;
+}
+
+.meta-item {
+    border-left: 2px solid var(--orange);
+    padding-left: 12px;
+}
+
+.meta-item strong {
+    display: block;
+    font-family: var(--heading);
+    font-size: 14px;
+}
+
+.meta-item span {
+    color: #a9abb1;
+    font-size: 10px;
+    display: block;
+    margin-top: 4px;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.intro-section {
+    padding: 75px 0 35px;
+}
+
+.intro-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 38px;
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: 35px;
+    align-items: center;
+}
+
+.intro-card h2 {
+    font-family: var(--heading);
+    font-size: 28px;
+    letter-spacing: -1px;
+    margin-bottom: 17px;
+}
+
+.intro-card h2 span {
+    color: var(--orange);
+}
+
+.intro-card p {
+    color: #777981;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.intro-stat {
+    background: var(--dark);
+    color: white;
+    padding: 25px;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.intro-stat strong {
+    display: block;
+    font-family: var(--heading);
+    color: var(--orange);
+    font-size: 45px;
+    line-height: 1;
+}
+
+.intro-stat span {
+    display: block;
+    color: #c1c2c7;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+/* =========================
+   MODEL OVERVIEW
+========================= */
+
+.model-section {
+    padding: 40px 0 65px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: var(--heading);
+    font-size: clamp(28px, 5vw, 43px);
+    letter-spacing: -1.5px;
+}
+
+.section-heading h2 span {
+    color: var(--orange);
+}
+
+.section-heading p {
+    max-width: 600px;
+    color: #777981;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 13px;
+}
+
+.stage-overview {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.stage-overview-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 20px 14px;
+    transition: 0.3s;
+}
+
+.stage-overview-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--orange);
+}
+
+.stage-overview-card span {
+    display: block;
+    color: var(--orange);
+    font-family: var(--heading);
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+.stage-overview-card h3 {
+    font-family: var(--heading);
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.stage-overview-card p {
+    color: #85878e;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* =========================
+   STAGE TIMELINE
+========================= */
+
+.timeline-section {
+    background: var(--dark);
+    color: white;
+    padding: 85px 0;
+}
+
+.timeline-heading {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+
+.timeline-heading .eyebrow {
+    margin-bottom: 15px;
+}
+
+.timeline-heading h2 {
+    font-family: var(--heading);
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.timeline-heading h2 span {
+    color: var(--orange);
+}
+
+.timeline-heading p {
+    color: #b7b8be;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 18px;
+}
+
+.timeline {
+    max-width: 900px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 34px;
+    width: 2px;
+    background: rgba(255,255,255,0.14);
+}
+
+.stage {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 25px;
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.stage:last-child {
+    margin-bottom: 0;
+}
+
+.stage-number {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 2px solid var(--orange);
+    background: var(--dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--orange);
+    font-family: var(--heading);
+    font-size: 22px;
+    font-weight: 800;
+    position: relative;
+    z-index: 2;
+}
+
+.stage-content {
+    background: #24272d;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.stage-content:hover {
+    border-color: rgba(255,112,67,0.65);
+}
+
+.stage-label {
+    color: var(--orange);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.stage-content h3 {
+    font-family: var(--heading);
+    font-size: 23px;
+    margin-bottom: 13px;
+}
+
+.stage-content p {
+    color: #b9bac0;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 13px;
+}
+
+.stage-content p:last-child {
+    margin-bottom: 0;
+}
+
+.stage-lesson {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 15px;
+    margin-top: 16px;
+}
+
+.stage-lesson strong {
+    color: white;
+    font-size: 11px;
+}
+
+.stage-lesson span {
+    color: #b9bac0;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* =========================
+   REFLECTION
+========================= */
+
+.reflection-section {
+    padding: 80px 0;
+}
+
+.reflection-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.reflection-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.reflection-card .reflection-icon {
+    width: 43px;
+    height: 43px;
+    background: #fff0ea;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.reflection-card h3 {
+    font-family: var(--heading);
+    font-size: 18px;
+    margin-bottom: 11px;
+}
+
+.reflection-card p {
+    color: #777981;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* =========================
+   KEY TAKEAWAYS
+========================= */
+
+.takeaways-section {
+    padding: 0 0 80px;
+}
+
+.takeaways-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 40px;
+}
+
+.takeaways-card h2 {
+    font-family: var(--heading);
+    font-size: 30px;
+    letter-spacing: -1px;
+    margin-bottom: 25px;
+}
+
+.takeaway-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px 30px;
+    list-style: none;
+}
+
+.takeaway-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #696b73;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.takeaway-list li span {
+    color: var(--orange);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+/* =========================
+   CLOSING
+========================= */
+
+.closing-section {
+    background: var(--dark);
+    color: white;
+    padding: 75px 0;
+}
+
+.closing-content {
+    text-align: center;
+    max-width: 720px;
+    margin: auto;
+}
+
+.closing-content .eyebrow {
+    margin-bottom: 15px;
+}
+
+.closing-content h2 {
+    font-family: var(--heading);
+    font-size: clamp(32px, 6vw, 55px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.closing-content h2 span {
+    color: var(--orange);
+}
+
+.closing-content p {
+    color: #b7b8be;
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 20px auto 27px;
+}
+
+.next-link {
+    display: inline-block;
+    background: var(--orange);
+    color: var(--dark);
+    padding: 15px 22px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.next-link:hover {
+    transform: translateY(-3px);
+    background: #ff906d;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #111317;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer p {
+    color: #92949a;
+    font-size: 11px;
+}
+
+.footer a {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 950px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .stage-overview {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media(max-width: 760px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--dark);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 5%;
+        gap: 0;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 13px 0;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .intro-card {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-stat {
+        max-width: 220px;
+    }
+
+    .stage-overview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reflection-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(max-width: 480px) {
+
+    .stage-overview {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stage {
+        grid-template-columns: 45px 1fr;
+        gap: 13px;
+    }
+
+    .stage-number {
+        width: 45px;
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .timeline::before {
+        left: 21px;
+    }
+
+    .stage-content {
+        padding: 20px;
+    }
+
+    .stage-content h3 {
+        font-size: 19px;
+    }
+
+    .takeaways-card {
+        padding: 25px;
+    }
+
+    .takeaway-list {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================
+   PRINT
+========================= */
+
+@media print {
+
+    .navbar,
+    .footer,
+    .closing-section {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    .hero,
+    .timeline-section {
+        background: white;
+        color: black;
+    }
+
+    .hero h1,
+    .hero h1 span,
+    .timeline-heading h2,
+    .timeline-heading h2 span {
+        color: black;
+    }
+
+    .hero-description,
+    .timeline-heading p,
+    .stage-content p,
+    .stage-lesson span {
+        color: #444;
+    }
+
+    .stage-content {
+        background: white;
+        border: 1px solid #ddd;
+    }
+
+    .stage-content h3,
+    .stage-lesson strong {
+        color: black;
+    }
+
+    .intro-section,
+    .reflection-section,
+    .takeaways-section,
+    .timeline-section {
+        padding: 20px 0;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+<div class="container nav-content">
+
+    <a href="index.html" class="logo">
+        TIISO<span>.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+
+        <a href="index.html">Home</a>
+        <a href="cv.html">My CV</a>
+        <a href="learning-journey.html">My Journey</a>
+        <a href="group-reflection.html" class="active">Group Work</a>
+        <a href="skills-projects.html">Skills & Projects</a>
+        <a href="study-resources.html">Study Resources</a>
+        <a href="application-letter.html">Application Letter</a>
+
+    </nav>
+
+</div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+    <div class="eyebrow">COLLABORATION / COMMUNICATION / DEVELOPMENT</div>
+
+    <h1>
+        Better<br>
+        <span>Together.</span>
+    </h1>
+
+    <p class="hero-description">
+        Working in a group is more than dividing tasks.
+        It involves understanding different personalities,
+        communicating ideas, managing challenges and
+        working towards a shared objective.
+    </p>
+
+    <div class="hero-meta">
+
+        <div class="meta-item">
+            <strong>05</strong>
+            <span>Development Stages</span>
+        </div>
+
+        <div class="meta-item">
+            <strong>Teamwork</strong>
+            <span>Core Theme</span>
+        </div>
+
+        <div class="meta-item">
+            <strong>Reflection</strong>
+            <span>Personal Learning</span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="intro-section">
+
+<div class="container">
+
+    <div class="intro-card">
+
+        <div>
+
+            <div class="eyebrow">UNDERSTANDING TEAMWORK</div>
+
+            <h2>
+                The science behind
+                <span>working together.</span>
+            </h2>
+
+            <p>
+                Group work is an important part of academic
+                and professional development. It exposes
+                individuals to different ideas, perspectives
+                and ways of approaching problems. Through
+                collaboration, members can combine their
+                strengths, support one another and achieve
+                objectives that may be difficult to accomplish
+                individually.
+            </p>
+
+            <p style="margin-top:13px;">
+                This reflection uses Bruce Tuckman's Group
+                Development Model to examine how a team
+                develops through five stages: forming,
+                storming, norming, performing and adjourning.
+            </p>
+
+        </div>
+
+
+        <div class="intro-stat">
+
+            <strong>5</strong>
+
+            <span>
+                Stages of Group Development
+                According to Tuckman
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- MODEL OVERVIEW -->
+
+<section class="model-section">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <div class="eyebrow">THE FRAMEWORK</div>
+
+        <h2>
+            Five stages. <span>One team.</span>
+        </h2>
+
+        <p>
+            Each stage represents a different part of
+            the group development process. Together,
+            they explain how individuals can develop
+            into a coordinated and productive team.
+        </p>
+
+    </div>
+
+
+    <div class="stage-overview">
+
+        <a href="#forming" class="stage-overview-card">
+            <span>01</span>
+            <h3>Forming</h3>
+            <p>Getting introduced and understanding the task.</p>
+        </a>
+
+        <a href="#storming" class="stage-overview-card">
+            <span>02</span>
+            <h3>Storming</h3>
+            <p>Managing differences and challenges.</p>
+        </a>
+
+        <a href="#norming" class="stage-overview-card">
+            <span>03</span>
+            <h3>Norming</h3>
+            <p>Building trust and shared expectations.</p>
+        </a>
+
+        <a href="#performing" class="stage-overview-card">
+            <span>04</span>
+            <h3>Performing</h3>
+            <p>Working efficiently towards the goal.</p>
+        </a>
+
+        <a href="#adjourning" class="stage-overview-card">
+            <span>05</span>
+            <h3>Adjourning</h3>
+            <p>Completing the task and reflecting.</p>
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- FIVE STAGES -->
+
+<section class="timeline-section" id="stages">
+
+<div class="container">
+
+    <div class="timeline-heading">
+
+        <div class="eyebrow">TUCKMAN'S GROUP DEVELOPMENT MODEL</div>
+
+        <h2>
+            The journey of
+            <span>team development.</span>
+        </h2>
+
+        <p>
+            A reflection on the five stages and what each
+            stage teaches me about being an effective
+            member of a team.
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+
+        <!-- FORMING -->
+
+        <div class="stage" id="forming">
+
+            <div class="stage-number">01</div>
+
+            <div class="stage-content">
+
+                <div class="stage-label">STAGE ONE</div>
+
+                <h3>Forming – Finding Our Direction</h3>
+
+                <p>
+                    The forming stage is where a group first
+                    comes together. Members introduce
+                    themselves, become familiar with one
+                    another and begin understanding the
+                    task they have been assigned.
+                </p>
+
+                <p>
+                    In a group setting, this stage involves
+                    getting to know different personalities,
+                    sharing initial ideas and identifying
+                    what needs to be achieved. At first,
+                    members may be unsure about their
+                    responsibilities or how best to contribute.
+                </p>
+
+                <p>
+                    I believe this stage is important because
+                    it establishes the foundation of the entire
+                    group's experience. It is an opportunity
+                    to listen, participate and understand
+                    the expectations of the task.
+                </p>
+
+                <div class="stage-lesson">
+                    <strong>My lesson:</strong><br>
+                    <span>
+                        Every successful team needs a clear
+                        purpose, mutual respect and an
+                        understanding of what it is trying
+                        to accomplish.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- STORMING -->
+
+        <div class="stage" id="storming">
+
+            <div class="stage-number">02</div>
+
+            <div class="stage-content">
+
+                <div class="stage-label">STAGE TWO</div>
+
+                <h3>Storming – Managing Differences</h3>
+
+                <p>
+                    The storming stage is when differences
+                    in opinions, working styles and expectations
+                    may become more noticeable. Members
+                    might disagree about ideas, responsibilities
+                    or the best way to complete the task.
+                </p>
+
+                <p>
+                    This stage reminds me that working with
+                    other people requires patience and
+                    understanding. Not everyone thinks
+                    the same way, and having different
+                    opinions does not necessarily mean
+                    that a group is failing.
+                </p>
+
+                <p>
+                    Instead of allowing disagreements to
+                    prevent progress, team members should
+                    communicate respectfully, consider
+                    alternative perspectives and focus on
+                    the common objective.
+                </p>
+
+                <div class="stage-lesson">
+                    <strong>My lesson:</strong><br>
+                    <span>
+                        Disagreements can become opportunities
+                        for improvement when they are handled
+                        through respectful communication.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- NORMING -->
+
+        <div class="stage" id="norming">
+
+            <div class="stage-number">03</div>
+
+            <div class="stage-content">
+
+                <div class="stage-label">STAGE THREE</div>
+
+                <h3>Norming – Building Understanding</h3>
+
+                <p>
+                    During the norming stage, the group
+                    begins developing a stronger sense
+                    of unity. Members become more
+                    comfortable working together,
+                    responsibilities become clearer and
+                    shared expectations begin to develop.
+                </p>
+
+                <p>
+                    This stage demonstrates the importance
+                    of cooperation. When everyone understands
+                    their role and respects the contributions
+                    of others, it becomes easier to coordinate
+                    activities and maintain progress.
+                </p>
+
+                <p>
+                    I recognise that trust is an important
+                    part of this process. A team becomes
+                    stronger when members communicate
+                    openly, support one another and take
+                    responsibility for their contributions.
+                </p>
+
+                <div class="stage-lesson">
+                    <strong>My lesson:</strong><br>
+                    <span>
+                        Effective teamwork depends on trust,
+                        accountability, respect and shared
+                        responsibility.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PERFORMING -->
+
+        <div class="stage" id="performing">
+
+            <div class="stage-number">04</div>
+
+            <div class="stage-content">
+
+                <div class="stage-label">STAGE FOUR</div>
+
+                <h3>Performing – Working Towards Success</h3>
+
+                <p>
+                    The performing stage is when the group
+                    becomes more organised and productive.
+                    Members understand their responsibilities,
+                    work towards the same goal and are able
+                    to cooperate with greater confidence.
+                </p>
+
+                <p>
+                    At this stage, the focus shifts towards
+                    completing the task effectively.
+                    Communication, time management and
+                    individual accountability become
+                    especially important.
+                </p>
+
+                <p>
+                    I have learned that productivity is not
+                    only about how much work each person
+                    completes. It is also about how well
+                    individual contributions connect to
+                    produce a successful outcome.
+                </p>
+
+                <div class="stage-lesson">
+                    <strong>My lesson:</strong><br>
+                    <span>
+                        A productive team is built when
+                        individuals combine their strengths
+                        and remain committed to a common goal.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ADJOURNING -->
+
+        <div class="stage" id="adjourning">
+
+            <div class="stage-number">05</div>
+
+            <div class="stage-content">
+
+                <div class="stage-label">STAGE FIVE</div>
+
+                <h3>Adjourning – Reflecting and Moving Forward</h3>
+
+                <p>
+                    The adjourning stage takes place when
+                    the group completes its task and its
+                    members begin to move on from the
+                    shared experience.
+                </p>
+
+                <p>
+                    This stage provides an opportunity
+                    to evaluate what went well, recognise
+                    individual contributions and identify
+                    areas that could be improved in future
+                    group activities.
+                </p>
+
+                <p>
+                    I see this as an important part of
+                    learning because completing a task
+                    is not the only measure of success.
+                    Understanding the process and
+                    recognising what the experience
+                    has taught us is equally valuable.
+                </p>
+
+                <div class="stage-lesson">
+                    <strong>My lesson:</strong><br>
+                    <span>
+                        Every completed project should leave
+                        us with knowledge and experience
+                        that we can apply to future challenges.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- PERSONAL REFLECTION -->
+
+<section class="reflection-section">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <div class="eyebrow">PERSONAL DEVELOPMENT</div>
+
+        <h2>
+            What teamwork has
+            <span>taught me.</span>
+        </h2>
+
+        <p>
+            Beyond the theory, group work provides
+            important lessons that can be applied
+            in academic, professional and everyday life.
+        </p>
+
+    </div>
+
+
+    <div class="reflection-grid">
+
+
+        <div class="reflection-card">
+
+            <div class="reflection-icon">💬</div>
+
+            <h3>Communication</h3>
+
+            <p>
+                I have learned that communication is
+                essential to collaboration. Sharing ideas,
+                listening carefully and asking questions
+                helps prevent misunderstandings and
+                allows everyone to contribute.
+            </p>
+
+        </div>
+
+
+        <div class="reflection-card">
+
+            <div class="reflection-icon">🤝</div>
+
+            <h3>Cooperation</h3>
+
+            <p>
+                Working with others requires recognising
+                that people have different strengths.
+                Cooperation means respecting those
+                differences and combining individual
+                abilities towards a common purpose.
+            </p>
+
+        </div>
+
+
+        <div class="reflection-card">
+
+            <div class="reflection-icon">⏳</div>
+
+            <h3>Time Management</h3>
+
+            <p>
+                Group tasks require planning and
+                accountability. I have learned the
+                importance of understanding deadlines,
+                organising responsibilities and making
+                consistent progress.
+            </p>
+
+        </div>
+
+
+        <div class="reflection-card">
+
+            <div class="reflection-icon">🧠</div>
+
+            <h3>Problem-Solving</h3>
+
+            <p>
+                Different perspectives can help a team
+                approach problems in new ways. Being
+                open to alternative solutions can improve
+                decision-making and the quality of work.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- KEY TAKEAWAYS -->
+
+<section class="takeaways-section">
+
+<div class="container">
+
+    <div class="takeaways-card">
+
+        <div class="eyebrow">FINAL REFLECTION</div>
+
+        <h2>My key takeaways.</h2>
+
+        <ul class="takeaway-list">
+
+            <li>
+                <span>✦</span>
+                <div>
+                    Teamwork requires commitment from
+                    every member, not just one individual.
+                </div>
+            </li>
+
+            <li>
+                <span>✦</span>
+                <div>
+                    Respecting different opinions helps
+                    create a more productive environment.
+                </div>
+            </li>
+
+            <li>
+                <span>✦</span>
+                <div>
+                    Clear communication helps a group
+                    remain focused and organised.
+                </div>
+            </li>
+
+            <li>
+                <span>✦</span>
+                <div>
+                    Accountability ensures that everyone
+                    contributes towards shared objectives.
+                </div>
+            </li>
+
+            <li>
+                <span>✦</span>
+                <div>
+                    Challenges can strengthen a team
+                    when they are managed constructively.
+                </div>
+            </li>
+
+            <li>
+                <span>✦</span>
+                <div>
+                    Reflection helps individuals improve
+                    their future teamwork experiences.
+                </div>
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- CLOSING -->
+
+<section class="closing-section">
+
+<div class="container">
+
+    <div class="closing-content">
+
+        <div class="eyebrow">MORE THAN AN ASSIGNMENT</div>
+
+        <h2>
+            Individual talent.<br>
+            Collective <span>progress.</span>
+        </h2>
+
+        <p>
+            My biggest takeaway is that meaningful
+            collaboration happens when individuals
+            recognise that success is not only about
+            what they can achieve alone, but also
+            about what they can accomplish together.
+        </p>
+
+        <a href="skills-projects.html" class="next-link">
+            EXPLORE MY SKILLS & PROJECTS →
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="container footer-content">
+
+    <p>
+        © <span id="currentYear"></span>
+        Tiiso Dwayne Matseka.
+    </p>
+
+    <a href="index.html">← Back to homepage</a>
+
+</div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("open");
+
+        menuToggle.textContent = "☰";
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
