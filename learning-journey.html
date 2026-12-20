@@ -1,0 +1,1138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tiiso Dwayne Matseka reflects on his academic journey as a Business Intelligence and Data Analytics student.">
+<meta name="author" content="Tiiso Dwayne Matseka">
+<meta name="theme-color" content="#17191d">
+
+<title>My Learning Journey | Tiiso Dwayne Matseka</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --dark: #17191d;
+    --dark-soft: #24272d;
+    --orange: #ff7043;
+    --light: #f3f0e9;
+    --white: #ffffff;
+    --grey: #85878e;
+    --border: #e6e2da;
+    --heading: 'Space Grotesk', sans-serif;
+    --body: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+    font-family: var(--body);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: var(--dark);
+    color: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--heading);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-links a {
+    font-size: 11px;
+    font-weight: 600;
+    color: #c5c6cb;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--orange);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+}
+
+/* HERO */
+
+.hero {
+    background: var(--dark);
+    color: white;
+    padding: 90px 0 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "01";
+    position: absolute;
+    right: 6%;
+    bottom: -90px;
+    font-family: var(--heading);
+    font-size: 300px;
+    font-weight: 800;
+    color: rgba(255,255,255,0.035);
+}
+
+.eyebrow {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: var(--heading);
+    font-size: clamp(45px, 8vw, 88px);
+    line-height: 0.98;
+    letter-spacing: -5px;
+    max-width: 900px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-description {
+    max-width: 620px;
+    color: #b9bac0;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 28px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+    position: relative;
+    z-index: 2;
+}
+
+.meta-item {
+    border-left: 2px solid var(--orange);
+    padding-left: 12px;
+}
+
+.meta-item strong {
+    display: block;
+    font-family: var(--heading);
+    font-size: 14px;
+}
+
+.meta-item span {
+    display: block;
+    color: #a9abb1;
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+/* ARTICLE AREA */
+
+.article-section {
+    padding: 80px 0;
+}
+
+.article-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 290px;
+    gap: 55px;
+    align-items: start;
+}
+
+.article {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 50px;
+}
+
+.article-label {
+    color: #e96b43;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.article h2 {
+    font-family: var(--heading);
+    font-size: clamp(27px, 4vw, 39px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    margin-bottom: 22px;
+}
+
+.article-intro {
+    color: #777981;
+    font-size: 15px;
+    line-height: 1.9;
+    border-left: 3px solid var(--orange);
+    padding-left: 20px;
+    margin-bottom: 35px;
+}
+
+.article p {
+    color: #656770;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 21px;
+}
+
+.article h3 {
+    font-family: var(--heading);
+    font-size: 21px;
+    margin: 36px 0 15px;
+    letter-spacing: -0.5px;
+}
+
+.article blockquote {
+    margin: 32px 0;
+    padding: 28px;
+    background: #fff1eb;
+    border-radius: 8px;
+    color: var(--dark);
+    font-family: var(--heading);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.article blockquote span {
+    display: block;
+    color: #e96b43;
+    font-family: var(--body);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-top: 14px;
+    text-transform: uppercase;
+}
+
+/* ARTICLE SIDEBAR */
+
+.article-sidebar {
+    display: grid;
+    gap: 20px;
+    position: sticky;
+    top: 105px;
+}
+
+.side-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.side-card h3 {
+    font-family: var(--heading);
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.contents-list {
+    list-style: none;
+}
+
+.contents-list li {
+    margin-bottom: 15px;
+}
+
+.contents-list a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #73757c;
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contents-list a:hover {
+    color: var(--orange);
+}
+
+.contents-list span {
+    color: var(--orange);
+    font-family: var(--heading);
+    font-weight: 800;
+}
+
+.quote-card {
+    background: var(--dark);
+    color: white;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.quote-card .quote-mark {
+    color: var(--orange);
+    font-size: 38px;
+    font-family: var(--heading);
+    line-height: 1;
+}
+
+.quote-card p {
+    font-family: var(--heading);
+    font-size: 17px;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+.quote-card small {
+    display: block;
+    color: #aeb0b7;
+    font-size: 10px;
+    margin-top: 17px;
+}
+
+/* VISUAL BREAK */
+
+.visual-break {
+    background: var(--dark);
+    color: white;
+    padding: 65px 0;
+    margin-top: 10px;
+}
+
+.visual-break-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.visual-break h2 {
+    font-family: var(--heading);
+    font-size: clamp(28px, 4vw, 43px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.visual-break h2 span {
+    color: var(--orange);
+}
+
+.visual-break p {
+    color: #b7b8be;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* IMAGE PLACEHOLDER */
+
+.image-placeholder {
+    min-height: 250px;
+    background: linear-gradient(135deg, #343841, #202329);
+    border: 1px dashed rgba(255,255,255,0.35);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    color: white;
+    margin-top: 25px;
+}
+
+.image-placeholder strong {
+    font-size: 13px;
+}
+
+.image-placeholder span {
+    color: #b7b8be;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+/* CLOSING */
+
+.closing-section {
+    padding: 80px 0;
+}
+
+.closing-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 45px;
+    text-align: center;
+}
+
+.closing-card .eyebrow {
+    margin-bottom: 15px;
+}
+
+.closing-card h2 {
+    font-family: var(--heading);
+    font-size: clamp(30px, 5vw, 48px);
+    letter-spacing: -2px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.closing-card h2 span {
+    color: var(--orange);
+}
+
+.closing-card p {
+    max-width: 570px;
+    margin: 18px auto 25px;
+    color: #777981;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.next-link {
+    display: inline-block;
+    background: var(--orange);
+    color: var(--dark);
+    padding: 15px 22px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.next-link:hover {
+    transform: translateY(-3px);
+    background: #ff906d;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #111317;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer p {
+    color: #92949a;
+    font-size: 11px;
+}
+
+.footer a {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 950px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .article-layout {
+        gap: 25px;
+        grid-template-columns: minmax(0, 1fr) 250px;
+    }
+
+    .article {
+        padding: 35px;
+    }
+
+}
+
+@media(max-width: 760px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--dark);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 5%;
+        gap: 0;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 13px 0;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .article-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .article-sidebar {
+        position: static;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .visual-break-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+}
+
+@media(max-width: 500px) {
+
+    .article {
+        padding: 24px;
+    }
+
+    .article-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-meta {
+        gap: 17px;
+    }
+
+    .closing-card {
+        padding: 30px 20px;
+    }
+
+}
+
+/* PRINT */
+
+@media print {
+
+    .navbar,
+    .footer,
+    .article-sidebar,
+    .visual-break,
+    .closing-section {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    .hero {
+        background: white;
+        color: black;
+        padding: 20px 0;
+    }
+
+    .hero h1,
+    .hero h1 span {
+        color: black;
+        font-size: 32px;
+    }
+
+    .hero-description {
+        color: #444;
+    }
+
+    .article-section {
+        padding: 0;
+    }
+
+    .article-layout {
+        display: block;
+    }
+
+    .article {
+        border: none;
+        padding: 0;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+<div class="container nav-content">
+
+    <a href="index.html" class="logo">
+        TIISO<span>.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+
+        <a href="index.html">Home</a>
+        <a href="cv.html">My CV</a>
+        <a href="learning-journey.html" class="active">My Journey</a>
+        <a href="group-reflection.html">Group Work</a>
+        <a href="skills-projects.html">Skills & Projects</a>
+        <a href="study-resources.html">Study Resources</a>
+        <a href="application-letter.html">Application Letter</a>
+
+    </nav>
+
+</div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+    <div class="eyebrow">MY STORY / MY DEVELOPMENT / MY FUTURE</div>
+
+    <h1>
+        The Journey<br>
+        Of <span>Becoming.</span>
+    </h1>
+
+    <p class="hero-description">
+        Every academic journey begins with a decision to learn.
+        Mine is about discovering new possibilities, developing
+        my abilities and building the foundation for the person
+        and professional I want to become.
+    </p>
+
+    <div class="hero-meta">
+
+        <div class="meta-item">
+            <strong>01</strong>
+            <span>Learning Journey</span>
+        </div>
+
+        <div class="meta-item">
+            <strong>BIDA</strong>
+            <span>Academic Programme</span>
+        </div>
+
+        <div class="meta-item">
+            <strong>Growth</strong>
+            <span>Personal Development</span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ARTICLE -->
+
+<main class="article-section">
+
+<div class="container article-layout">
+
+
+<article class="article">
+
+    <div class="article-label">
+        REFLECTION / ACADEMIC EXPERIENCE
+    </div>
+
+    <h2>
+        Learning Beyond the Classroom:
+        My Journey into Business Intelligence
+        and Data Analytics
+    </h2>
+
+    <p class="article-intro">
+        Starting my journey at Botswana Accountancy College
+        has been an important step towards my ambitions.
+        Studying Business Intelligence and Data Analytics
+        has introduced me to a world where technology,
+        information and business decisions connect.
+    </p>
+
+
+    <h3 id="beginning">
+        A New Beginning
+    </h3>
+
+    <p>
+        Beginning my studies in Business Intelligence and
+        Data Analytics (BIDA) has been an exciting experience.
+        I entered this programme knowing that I wanted to
+        develop myself academically and gain skills that
+        could open doors in the future. However, studying
+        at college has also shown me that learning requires
+        more than simply attending classes. It requires
+        curiosity, commitment, discipline and the willingness
+        to keep improving.
+    </p>
+
+
+    <h3 id="discovering">
+        Discovering New Knowledge
+    </h3>
+
+    <p>
+        One of the most interesting parts of my learning
+        journey has been discovering how information can
+        be transformed into something useful. Through my
+        studies, I have started developing an understanding
+        of data, databases, programming and business processes.
+        Subjects involving computer technology, mathematics
+        and statistics have helped me appreciate the
+        relationship between technology and problem-solving.
+    </p>
+
+    <p>
+        I have also been introduced to tools and technologies
+        such as SQL, Python, Microsoft Excel and Power BI.
+        These are important areas that I want to continue
+        practising because they can help me analyse information,
+        identify patterns and communicate findings through
+        meaningful visualisations.
+    </p>
+
+
+    <blockquote>
+        "The goal is not simply to collect knowledge,
+        but to learn how to use it to solve real problems."
+        <span>My Learning Philosophy</span>
+    </blockquote>
+
+
+    <h3 id="challenges">
+        Challenges and Personal Growth
+    </h3>
+
+    <p>
+        Like any new experience, my academic journey comes
+        with challenges. Adjusting to a different learning
+        environment, understanding unfamiliar concepts
+        and managing academic responsibilities requires
+        effort. I have realised that some topics need more
+        time and practice before they become clear.
+    </p>
+
+    <p>
+        These experiences have taught me the importance
+        of patience and consistency. Instead of expecting
+        everything to make sense immediately, I am learning
+        to ask questions, revisit difficult concepts and
+        approach problems from different angles. I am also
+        becoming more aware of the importance of managing
+        my time and taking responsibility for my own progress.
+    </p>
+
+
+    <h3 id="lessons">
+        Lessons Beyond Academics
+    </h3>
+
+    <p>
+        My development is not limited to what I learn in
+        lectures. Being involved in sport, particularly
+        representing Botswana in darts, has taught me
+        discipline, focus, resilience and the value of
+        preparation. I recognise that these qualities
+        are equally important in education and professional
+        life.
+    </p>
+
+    <p>
+        I am learning that progress is not always immediate.
+        It is built through repeated effort, learning from
+        mistakes and remaining committed even when things
+        become difficult. This mindset influences how I
+        approach my academic responsibilities and personal
+        goals.
+    </p>
+
+
+    <h3 id="future">
+        Looking Towards the Future
+    </h3>
+
+    <p>
+        My long-term ambition is to establish myself in
+        the data analysis and business intelligence field.
+        I want to graduate with my current qualification,
+        pursue further education and gain practical
+        experience that will prepare me for the working
+        world. Beyond that, I have an entrepreneurial
+        ambition to build my own company and contribute
+        to business development in Botswana.
+    </p>
+
+    <p>
+        I understand that these goals will require dedication,
+        continuous learning and the ability to adapt to
+        change. My current studies are therefore more than
+        an academic requirement; they are part of a bigger
+        journey towards independence, professional growth
+        and creating something meaningful.
+    </p>
+
+
+    <h3 id="conclusion">
+        My Biggest Takeaway
+    </h3>
+
+    <p>
+        Looking back at my journey so far, I have realised
+        that education is not only about earning qualifications.
+        It is also about discovering my strengths, recognising
+        areas where I need to improve and developing the
+        confidence to pursue bigger opportunities.
+    </p>
+
+    <p>
+        I am still learning, still growing and still figuring
+        out how to turn my ambitions into reality. What
+        matters most is that I remain consistent, open-minded
+        and willing to put in the work. I see this stage
+        of my life as the foundation for everything I hope
+        to achieve in the future.
+    </p>
+
+</article>
+
+
+<!-- SIDEBAR -->
+
+<aside class="article-sidebar">
+
+    <div class="side-card">
+
+        <h3>Inside This Reflection</h3>
+
+        <ul class="contents-list">
+
+            <li>
+                <a href="#beginning">
+                    <span>01</span> A New Beginning
+                </a>
+            </li>
+
+            <li>
+                <a href="#discovering">
+                    <span>02</span> Discovering Knowledge
+                </a>
+            </li>
+
+            <li>
+                <a href="#challenges">
+                    <span>03</span> Challenges & Growth
+                </a>
+            </li>
+
+            <li>
+                <a href="#lessons">
+                    <span>04</span> Lessons Beyond Academics
+                </a>
+            </li>
+
+            <li>
+                <a href="#future">
+                    <span>05</span> Looking Ahead
+                </a>
+            </li>
+
+            <li>
+                <a href="#conclusion">
+                    <span>06</span> Biggest Takeaway
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <div class="quote-card">
+
+        <div class="quote-mark">“</div>
+
+        <p>
+            Consistency turns potential into progress.
+        </p>
+
+        <small>MY PERSONAL REMINDER</small>
+
+    </div>
+
+
+    <div class="side-card">
+
+        <h3>My Academic Focus</h3>
+
+        <div class="contents-list">
+
+            <li>
+                <a href="#discovering">
+                    <span>✦</span> Data Analysis
+                </a>
+            </li>
+
+            <li>
+                <a href="#discovering">
+                    <span>✦</span> Programming
+                </a>
+            </li>
+
+            <li>
+                <a href="#discovering">
+                    <span>✦</span> Business Intelligence
+                </a>
+            </li>
+
+        </div>
+
+    </div>
+
+</aside>
+
+
+</div>
+
+</main>
+
+
+<!-- VISUAL BREAK -->
+
+<section class="visual-break">
+
+<div class="container visual-break-content">
+
+    <div>
+
+        <div class="eyebrow">THE BIGGER PICTURE</div>
+
+        <h2>
+            Building a future through
+            <span>knowledge and action.</span>
+        </h2>
+
+        <div class="image-placeholder">
+
+            <div style="font-size:40px;margin-bottom:12px;">📸</div>
+
+            <strong>Academic / Campus Photograph</strong>
+
+            <span>
+                Optional: Add a photograph of Tiiso
+                studying or at Botswana Accountancy College.
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div>
+
+        <p>
+            My academic experience is teaching me that
+            meaningful progress comes from combining
+            knowledge with practical effort. Every new
+            concept, challenge and experience contributes
+            to the person I am becoming.
+        </p>
+
+        <p style="margin-top:18px;">
+            I want to use what I learn not only to achieve
+            personal success, but also to create opportunities,
+            solve problems and make a positive contribution
+            through technology and business.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- CLOSING -->
+
+<section class="closing-section">
+
+<div class="container">
+
+    <div class="closing-card">
+
+        <div class="eyebrow">THE JOURNEY CONTINUES</div>
+
+        <h2>
+            Still learning.<br>
+            Still <span>becoming.</span>
+        </h2>
+
+        <p>
+            This is only one chapter of my development.
+            There is more to discover, more to build
+            and more to achieve.
+        </p>
+
+        <a href="group-reflection.html" class="next-link">
+            EXPLORE MY GROUP WORK REFLECTION →
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="container footer-content">
+
+    <p>
+        © <span id="currentYear"></span>
+        Tiiso Dwayne Matseka.
+    </p>
+
+    <a href="index.html">← Back to homepage</a>
+
+</div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("open");
+
+        menuToggle.textContent = "☰";
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
