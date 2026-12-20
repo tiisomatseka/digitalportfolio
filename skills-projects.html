@@ -1,0 +1,1868 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore Tiiso Dwayne Matseka's technical skills, data analytics interests and academic projects.">
+<meta name="author" content="Tiiso Dwayne Matseka">
+<meta name="theme-color" content="#17191d">
+
+<title>Skills & Projects | Tiiso Dwayne Matseka</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+:root {
+    --dark: #17191d;
+    --dark-soft: #24272d;
+    --orange: #ff7043;
+    --light: #f3f0e9;
+    --white: #ffffff;
+    --grey: #85878e;
+    --border: #e6e2da;
+    --heading: 'Space Grotesk', sans-serif;
+    --body: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+    font-family: var(--body);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    background: var(--dark);
+    color: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--heading);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+.nav-links a {
+    color: #c5c6cb;
+    font-size: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--orange);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    background: var(--dark);
+    color: white;
+    padding: 90px 0 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "SKILLS";
+    position: absolute;
+    right: -10px;
+    bottom: -75px;
+    font-family: var(--heading);
+    font-size: 180px;
+    font-weight: 800;
+    color: rgba(255,255,255,0.035);
+    pointer-events: none;
+}
+
+.eyebrow {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: var(--heading);
+    font-size: clamp(45px, 8vw, 85px);
+    line-height: 1;
+    letter-spacing: -4px;
+    max-width: 850px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-description {
+    max-width: 630px;
+    color: #b9bac0;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 27px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 21px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 800;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.btn-orange {
+    background: var(--orange);
+    color: var(--dark);
+}
+
+.btn-orange:hover {
+    background: #ff906d;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border-color: rgba(255,255,255,0.3);
+    color: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--orange);
+    color: var(--orange);
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.intro-section {
+    padding: 75px 0 30px;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.intro-copy h2 {
+    font-family: var(--heading);
+    font-size: clamp(28px, 4vw, 42px);
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.intro-copy h2 span {
+    color: var(--orange);
+}
+
+.intro-copy p {
+    color: #777981;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.intro-visual {
+    min-height: 280px;
+    background: var(--dark);
+    color: white;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.intro-visual::after {
+    content: "</>";
+    position: absolute;
+    right: 15px;
+    bottom: -35px;
+    color: rgba(255,255,255,0.06);
+    font-family: var(--heading);
+    font-size: 130px;
+    font-weight: 800;
+}
+
+.visual-top {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.visual-code {
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 2;
+    color: #c9cbd1;
+    position: relative;
+    z-index: 2;
+}
+
+.visual-code .highlight {
+    color: var(--orange);
+}
+
+/* =========================
+   SKILLS OVERVIEW
+========================= */
+
+.skills-section {
+    padding: 65px 0 80px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: var(--heading);
+    font-size: clamp(30px, 5vw, 45px);
+    letter-spacing: -1.5px;
+}
+
+.section-heading h2 span {
+    color: var(--orange);
+}
+
+.section-heading p {
+    max-width: 620px;
+    color: #777981;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 13px;
+}
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.skill-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px 20px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--orange);
+}
+
+.skill-icon {
+    width: 49px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff0ea;
+    border-radius: 10px;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.skill-card h3 {
+    font-family: var(--heading);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #777981;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.skill-status {
+    display: inline-block;
+    margin-top: 18px;
+    background: #f4f1eb;
+    color: #777981;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-size: 9px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+/* =========================
+   FILTERS
+========================= */
+
+.projects-section {
+    background: white;
+    padding: 85px 0;
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    border: 1px solid var(--border);
+    background: white;
+    color: #777981;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--dark);
+    border-color: var(--dark);
+    color: white;
+}
+
+/* =========================
+   PROJECT CARDS
+========================= */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: #faf9f6;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+}
+
+.project-card.hidden {
+    display: none;
+}
+
+.project-visual {
+    min-height: 225px;
+    background: linear-gradient(140deg, #282c34, #17191d);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+}
+
+.project-visual .project-symbol {
+    font-family: var(--heading);
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--orange);
+    margin-bottom: 12px;
+}
+
+.project-visual strong {
+    font-size: 13px;
+}
+
+.project-visual small {
+    color: #b7b8be;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+.project-visual .visual-number {
+    position: absolute;
+    top: 17px;
+    left: 18px;
+    color: rgba(255,255,255,0.45);
+    font-family: var(--heading);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.project-content {
+    padding: 26px;
+}
+
+.project-category {
+    color: #e96b43;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 11px;
+}
+
+.project-content h3 {
+    font-family: var(--heading);
+    font-size: 20px;
+    margin-bottom: 11px;
+}
+
+.project-content p {
+    color: #777981;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 18px;
+}
+
+.project-tags span {
+    background: #efede7;
+    color: #666870;
+    padding: 7px 9px;
+    border-radius: 4px;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+/* =========================
+   PROJECT NOTE
+========================= */
+
+.project-note {
+    margin-top: 25px;
+    background: #fff0ea;
+    border-left: 3px solid var(--orange);
+    border-radius: 5px;
+    padding: 18px 20px;
+}
+
+.project-note p {
+    color: #686a72;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* =========================
+   WORKING PROCESS
+========================= */
+
+.process-section {
+    padding: 85px 0;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.process-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 23px;
+}
+
+.process-number {
+    color: var(--orange);
+    font-family: var(--heading);
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.process-card h3 {
+    font-family: var(--heading);
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.process-card p {
+    color: #777981;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* =========================
+   SOFT SKILLS
+========================= */
+
+.personal-section {
+    background: var(--dark);
+    color: white;
+    padding: 75px 0;
+}
+
+.personal-section .section-heading p {
+    color: #b7b8be;
+}
+
+.personal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.personal-card {
+    background: #24272d;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 9px;
+    padding: 24px;
+}
+
+.personal-card span {
+    display: block;
+    color: var(--orange);
+    font-size: 23px;
+    margin-bottom: 14px;
+}
+
+.personal-card h3 {
+    font-family: var(--heading);
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.personal-card p {
+    color: #b7b8be;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* =========================
+   FUTURE GOALS
+========================= */
+
+.future-section {
+    padding: 80px 0;
+}
+
+.future-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 42px;
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: 35px;
+    align-items: center;
+}
+
+.future-card h2 {
+    font-family: var(--heading);
+    font-size: 31px;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.future-card h2 span {
+    color: var(--orange);
+}
+
+.future-card p {
+    color: #777981;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.future-highlight {
+    background: var(--dark);
+    color: white;
+    padding: 25px;
+    border-radius: 9px;
+}
+
+.future-highlight strong {
+    display: block;
+    color: var(--orange);
+    font-family: var(--heading);
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.future-highlight span {
+    color: #c0c1c6;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* =========================
+   CLOSING
+========================= */
+
+.closing-section {
+    background: var(--dark);
+    color: white;
+    padding: 75px 0;
+    text-align: center;
+}
+
+.closing-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.closing-content h2 {
+    font-family: var(--heading);
+    font-size: clamp(32px, 6vw, 55px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.closing-content h2 span {
+    color: var(--orange);
+}
+
+.closing-content p {
+    color: #b7b8be;
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 20px auto 27px;
+}
+
+.next-link {
+    display: inline-block;
+    background: var(--orange);
+    color: var(--dark);
+    padding: 15px 22px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.next-link:hover {
+    transform: translateY(-3px);
+    background: #ff906d;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #111317;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer p {
+    color: #92949a;
+    font-size: 11px;
+}
+
+.footer a {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 950px) {
+
+    .nav-links {
+        gap: 11px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .skill-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 760px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--dark);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 5%;
+        gap: 0;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 13px 0;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .intro-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .personal-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .future-card {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(max-width: 480px) {
+
+    .skill-grid,
+    .process-grid,
+    .personal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-content {
+        padding: 21px;
+    }
+
+    .future-card {
+        padding: 27px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+}
+
+/* =========================
+   PRINT
+========================= */
+
+@media print {
+
+    .navbar,
+    .footer,
+    .filter-bar,
+    .closing-section {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    .hero,
+    .personal-section {
+        background: white;
+        color: black;
+    }
+
+    .hero h1,
+    .hero h1 span,
+    .personal-section h2 {
+        color: black;
+    }
+
+    .hero-description,
+    .personal-section .section-heading p,
+    .personal-card p {
+        color: #444;
+    }
+
+    .personal-card,
+    .project-card,
+    .skill-card {
+        background: white;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+
+    .personal-card h3 {
+        color: black;
+    }
+
+    .projects-section,
+    .skills-section,
+    .process-section,
+    .personal-section,
+    .future-section {
+        padding: 25px 0;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header class="navbar">
+
+<div class="container nav-content">
+
+    <a href="index.html" class="logo">
+        TIISO<span>.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+
+        <a href="index.html">Home</a>
+        <a href="cv.html">My CV</a>
+        <a href="learning-journey.html">My Journey</a>
+        <a href="group-reflection.html">Group Work</a>
+        <a href="skills-projects.html" class="active">Skills & Projects</a>
+        <a href="study-resources.html">Study Resources</a>
+        <a href="application-letter.html">Application Letter</a>
+
+    </nav>
+
+</div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+<div class="container">
+
+    <div class="eyebrow">
+        CAPABILITIES / CREATIVITY / PRACTICAL LEARNING
+    </div>
+
+    <h1>
+        Skills Into<br>
+        <span>Possibilities.</span>
+    </h1>
+
+    <p class="hero-description">
+        A look at the technical abilities I am developing,
+        the tools I am exploring and the practical
+        opportunities I want to pursue through Business
+        Intelligence and Data Analytics.
+    </p>
+
+    <div class="hero-buttons">
+
+        <a href="#projects" class="btn btn-orange">
+            EXPLORE MY PROJECTS ↓
+        </a>
+
+        <a href="cv.html" class="btn btn-outline">
+            VIEW MY CV ↗
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     INTRODUCTION
+========================= -->
+
+<section class="intro-section">
+
+<div class="container intro-grid">
+
+    <div class="intro-copy">
+
+        <div class="eyebrow">MY TECHNICAL DEVELOPMENT</div>
+
+        <h2>
+            Learning how to turn
+            <span>data into insight.</span>
+        </h2>
+
+        <p>
+            My interest in technology and data has grown
+            through my studies in Business Intelligence
+            and Data Analytics. I am developing an
+            understanding of how information can be
+            collected, organised, analysed and presented
+            to support better decisions.
+        </p>
+
+        <p>
+            I am particularly interested in learning how
+            different tools work together to solve problems.
+            My focus is on strengthening my foundations,
+            gaining practical experience and improving
+            through consistent practice.
+        </p>
+
+    </div>
+
+
+    <div class="intro-visual">
+
+        <div class="visual-top">
+            MY LEARNING APPROACH
+        </div>
+
+        <div class="visual-code">
+            <div><span class="highlight">01.</span> Learn the concept</div>
+            <div><span class="highlight">02.</span> Practise the skill</div>
+            <div><span class="highlight">03.</span> Apply the knowledge</div>
+            <div><span class="highlight">04.</span> Improve the result</div>
+            <br>
+            <div style="color:var(--orange);">
+                // Progress through practice.
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     TECHNICAL SKILLS
+========================= -->
+
+<section class="skills-section">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <div class="eyebrow">01 / TECHNICAL TOOLKIT</div>
+
+        <h2>
+            Tools I am <span>developing.</span>
+        </h2>
+
+        <p>
+            These are the technical areas I am currently
+            exploring and strengthening through my
+            academic studies and independent practice.
+        </p>
+
+    </div>
+
+
+    <div class="skill-grid">
+
+
+        <div class="skill-card">
+
+            <div class="skill-icon">🗄️</div>
+
+            <h3>SQL</h3>
+
+            <p>
+                Learning how to work with databases,
+                retrieve information and use queries
+                to organise and manage data.
+            </p>
+
+            <span class="skill-status">
+                Developing Skill
+            </span>
+
+        </div>
+
+
+        <div class="skill-card">
+
+            <div class="skill-icon">🐍</div>
+
+            <h3>Python</h3>
+
+            <p>
+                Developing programming fundamentals,
+                logical thinking and problem-solving
+                through code.
+            </p>
+
+            <span class="skill-status">
+                Developing Skill
+            </span>
+
+        </div>
+
+
+        <div class="skill-card">
+
+            <div class="skill-icon">📊</div>
+
+            <h3>Microsoft Excel</h3>
+
+            <p>
+                Exploring spreadsheets, data organisation,
+                formulas and methods of analysing
+                information.
+            </p>
+
+            <span class="skill-status">
+                Developing Skill
+            </span>
+
+        </div>
+
+
+        <div class="skill-card">
+
+            <div class="skill-icon">📈</div>
+
+            <h3>Power BI</h3>
+
+            <p>
+                Exploring data visualisation and
+                dashboard development to communicate
+                information clearly.
+            </p>
+
+            <span class="skill-status">
+                Developing Skill
+            </span>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PROJECT SHOWCASE
+========================= -->
+
+<section class="projects-section" id="projects">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <div class="eyebrow">02 / PRACTICAL APPLICATION</div>
+
+        <h2>
+            Exploring through <span>projects.</span>
+        </h2>
+
+        <p>
+            Practical work helps me connect classroom
+            knowledge with real-world applications.
+            These project areas represent the technical
+            skills I am developing and applying.
+        </p>
+
+    </div>
+
+
+    <!-- PROJECT FILTERS -->
+
+    <div class="filter-bar">
+
+        <button class="filter-btn active"
+                data-filter="all">
+            All Areas
+        </button>
+
+        <button class="filter-btn"
+                data-filter="database">
+            SQL & Databases
+        </button>
+
+        <button class="filter-btn"
+                data-filter="programming">
+            Programming
+        </button>
+
+        <button class="filter-btn"
+                data-filter="analytics">
+            Data Analysis
+        </button>
+
+        <button class="filter-btn"
+                data-filter="visualisation">
+            Visualisation
+        </button>
+
+    </div>
+
+
+    <!-- PROJECT CARDS -->
+
+    <div class="project-grid">
+
+
+        <!-- SQL PROJECT -->
+
+        <article class="project-card"
+                 data-category="database">
+
+            <div class="project-visual">
+
+                <span class="visual-number">PROJECT 01</span>
+
+                <div class="project-symbol">SQL</div>
+
+                <strong>Database Querying</strong>
+
+                <small>
+                    Screenshot placeholder – add SQL work
+                </small>
+
+            </div>
+
+            <div class="project-content">
+
+                <div class="project-category">
+                    DATABASE TECHNOLOGY
+                </div>
+
+                <h3>SQL & Database Practice</h3>
+
+                <p>
+                    Exploring how relational databases
+                    store information and how SQL queries
+                    can be used to retrieve and organise
+                    relevant records.
+                </p>
+
+                <div class="project-tags">
+                    <span>SQL</span>
+                    <span>Databases</span>
+                    <span>Queries</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PYTHON PROJECT -->
+
+        <article class="project-card"
+                 data-category="programming">
+
+            <div class="project-visual">
+
+                <span class="visual-number">PROJECT 02</span>
+
+                <div class="project-symbol">Py</div>
+
+                <strong>Programming Practice</strong>
+
+                <small>
+                    Screenshot placeholder – add Python work
+                </small>
+
+            </div>
+
+            <div class="project-content">
+
+                <div class="project-category">
+                    PROGRAMMING
+                </div>
+
+                <h3>Python Fundamentals</h3>
+
+                <p>
+                    Developing an understanding of
+                    programming logic, variables,
+                    conditional statements and other
+                    foundational concepts through practice.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Programming Logic</span>
+                    <span>Problem-Solving</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- EXCEL PROJECT -->
+
+        <article class="project-card"
+                 data-category="analytics">
+
+            <div class="project-visual">
+
+                <span class="visual-number">PROJECT 03</span>
+
+                <div class="project-symbol">XLS</div>
+
+                <strong>Spreadsheet Analysis</strong>
+
+                <small>
+                    Screenshot placeholder – add Excel work
+                </small>
+
+            </div>
+
+            <div class="project-content">
+
+                <div class="project-category">
+                    DATA ANALYSIS
+                </div>
+
+                <h3>Microsoft Excel Practice</h3>
+
+                <p>
+                    Exploring how spreadsheets can be
+                    used to organise information, work
+                    with formulas and analyse data
+                    in a structured way.
+                </p>
+
+                <div class="project-tags">
+                    <span>Excel</span>
+                    <span>Spreadsheets</span>
+                    <span>Data Organisation</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- POWER BI PROJECT -->
+
+        <article class="project-card"
+                 data-category="visualisation">
+
+            <div class="project-visual">
+
+                <span class="visual-number">PROJECT 04</span>
+
+                <div class="project-symbol">BI</div>
+
+                <strong>Power BI Dashboard</strong>
+
+                <small>
+                    Screenshot placeholder – add dashboard
+                </small>
+
+            </div>
+
+            <div class="project-content">
+
+                <div class="project-category">
+                    DATA VISUALISATION
+                </div>
+
+                <h3>Power BI Dashboard Development</h3>
+
+                <p>
+                    Exploring how data can be represented
+                    through visual reports and dashboards
+                    to make information easier to understand
+                    and interpret.
+                </p>
+
+                <div class="project-tags">
+                    <span>Power BI</span>
+                    <span>Dashboards</span>
+                    <span>Visualisation</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+
+    <div class="project-note">
+
+        <p>
+            <strong>Portfolio update:</strong>
+            Replace each project placeholder with a genuine
+            screenshot of Tiiso's work. Add the actual
+            assignment or project name, what was done,
+            the tools used and what was learned. The
+            descriptions above are learning-area summaries,
+            not claims that four completed projects already exist.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PROBLEM-SOLVING PROCESS
+========================= -->
+
+<section class="process-section">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <div class="eyebrow">03 / MY APPROACH</div>
+
+        <h2>
+            How I approach <span>problems.</span>
+        </h2>
+
+        <p>
+            Developing technical skills also means
+            learning how to approach unfamiliar
+            challenges in a structured way.
+        </p>
+
+    </div>
+
+
+    <div class="process-grid">
+
+
+        <div class="process-card">
+
+            <div class="process-number">01</div>
+
+            <h3>Understand</h3>
+
+            <p>
+                Identify the problem, understand the
+                requirements and determine what
+                information is needed.
+            </p>
+
+        </div>
+
+
+        <div class="process-card">
+
+            <div class="process-number">02</div>
+
+            <h3>Investigate</h3>
+
+            <p>
+                Explore possible solutions, research
+                relevant concepts and identify
+                appropriate tools.
+            </p>
+
+        </div>
+
+
+        <div class="process-card">
+
+            <div class="process-number">03</div>
+
+            <h3>Apply</h3>
+
+            <p>
+                Use the knowledge and tools available
+                to work towards a practical solution.
+            </p>
+
+        </div>
+
+
+        <div class="process-card">
+
+            <div class="process-number">04</div>
+
+            <h3>Improve</h3>
+
+            <p>
+                Review the result, identify mistakes
+                and make improvements through
+                continuous practice.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PERSONAL SKILLS
+========================= -->
+
+<section class="personal-section">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <div class="eyebrow">04 / BEYOND TECHNICAL KNOWLEDGE</div>
+
+        <h2>
+            The qualities behind <span>the skills.</span>
+        </h2>
+
+        <p>
+            Technical knowledge matters, but the
+            attitude and discipline used to apply
+            that knowledge are equally important.
+        </p>
+
+    </div>
+
+
+    <div class="personal-grid">
+
+
+        <div class="personal-card">
+
+            <span>◈</span>
+
+            <h3>Resilience</h3>
+
+            <p>
+                Remaining determined when faced
+                with difficult tasks and continuing
+                to learn from challenges.
+            </p>
+
+        </div>
+
+
+        <div class="personal-card">
+
+            <span>✦</span>
+
+            <h3>Discipline</h3>
+
+            <p>
+                Staying committed to responsibilities,
+                preparation and consistent improvement.
+            </p>
+
+        </div>
+
+
+        <div class="personal-card">
+
+            <span>◎</span>
+
+            <h3>Persistence</h3>
+
+            <p>
+                Continuing to work towards goals
+                even when progress requires patience
+                and repeated effort.
+            </p>
+
+        </div>
+
+
+        <div class="personal-card">
+
+            <span>⌘</span>
+
+            <h3>Problem-Solving</h3>
+
+            <p>
+                Approaching challenges thoughtfully
+                and exploring different ways
+                to find solutions.
+            </p>
+
+        </div>
+
+
+        <div class="personal-card">
+
+            <span>↗</span>
+
+            <h3>Ambition</h3>
+
+            <p>
+                Setting meaningful goals and
+                remaining motivated to develop
+                new abilities.
+            </p>
+
+        </div>
+
+
+        <div class="personal-card">
+
+            <span>◇</span>
+
+            <h3>Adaptability</h3>
+
+            <p>
+                Being open to new ideas, learning
+                unfamiliar tools and adjusting
+                to different situations.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FUTURE GOALS
+========================= -->
+
+<section class="future-section">
+
+<div class="container">
+
+    <div class="future-card">
+
+        <div>
+
+            <div class="eyebrow">05 / WHAT COMES NEXT</div>
+
+            <h2>
+                From student to
+                <span>problem-solver.</span>
+            </h2>
+
+            <p>
+                My goal is to continue developing my
+                technical abilities, complete my BIDA
+                qualification and pursue further education.
+                I want to gain practical experience in
+                data analysis and business intelligence
+                while building the foundation for my
+                long-term entrepreneurial ambitions.
+            </p>
+
+            <p style="margin-top:13px;">
+                I believe that every skill I develop
+                creates another opportunity to solve
+                problems, contribute to organisations
+                and eventually build a business of my own.
+            </p>
+
+        </div>
+
+
+        <div class="future-highlight">
+
+            <strong>Keep Building.</strong>
+
+            <span>
+                Learn consistently. Apply knowledge.
+                Improve continuously. Create opportunities.
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CLOSING
+========================= -->
+
+<section class="closing-section">
+
+<div class="container">
+
+    <div class="closing-content">
+
+        <div class="eyebrow">THE NEXT CHAPTER</div>
+
+        <h2>
+            Potential means little<br>
+            without <span>application.</span>
+        </h2>
+
+        <p>
+            I am focused on turning what I learn
+            into practical abilities, meaningful
+            experiences and opportunities for growth.
+        </p>
+
+        <a href="application-letter.html" class="next-link">
+            VIEW MY INDUSTRIAL ATTACHMENT APPLICATION →
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+<div class="container footer-content">
+
+    <p>
+        © <span id="currentYear"></span>
+        Tiiso Dwayne Matseka.
+    </p>
+
+    <a href="index.html">
+        ← Back to homepage
+    </a>
+
+</div>
+
+</footer>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("open");
+
+        menuToggle.textContent = "☰";
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+
+// PROJECT FILTER
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-card");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        const selectedFilter = this.dataset.filter;
+
+        filterButtons.forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+        projectCards.forEach(card => {
+
+            const category = card.dataset.category;
+
+            if (
+                selectedFilter === "all" ||
+                category === selectedFilter
+            ) {
+
+                card.classList.remove("hidden");
+
+            } else {
+
+                card.classList.add("hidden");
+
+            }
+
+        });
+
+    });
+
+});
+
+
+// CURRENT YEAR
+
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
