@@ -1,0 +1,1503 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Curriculum Vitae of Tiiso Dwayne Matseka, Business Intelligence and Data Analytics student.">
+<meta name="author" content="Tiiso Dwayne Matseka">
+<meta name="theme-color" content="#17191d">
+
+<title>My CV | Tiiso Dwayne Matseka</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+:root {
+    --dark: #17191d;
+    --dark-soft: #24272d;
+    --orange: #ff7043;
+    --light: #f3f0e9;
+    --white: #ffffff;
+    --grey: #85878e;
+    --border: #e6e2da;
+    --heading: 'Space Grotesk', sans-serif;
+    --body: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+    font-family: var(--body);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    background: var(--dark);
+    color: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--heading);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 600;
+    color: #c5c6cb;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--orange);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.page-hero {
+    background: var(--dark);
+    color: white;
+    padding: 75px 0 85px;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero::after {
+    content: "CV";
+    position: absolute;
+    right: 4%;
+    bottom: -85px;
+    font-family: var(--heading);
+    font-size: 260px;
+    font-weight: 800;
+    color: rgba(255,255,255,0.035);
+    pointer-events: none;
+}
+
+.page-label {
+    color: var(--orange);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.page-hero h1 {
+    font-family: var(--heading);
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1;
+    letter-spacing: -4px;
+    max-width: 800px;
+    position: relative;
+    z-index: 2;
+}
+
+.page-hero h1 span {
+    color: var(--orange);
+}
+
+.page-hero p {
+    max-width: 620px;
+    color: #b9bac0;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 23px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 21px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 800;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.btn-orange {
+    background: var(--orange);
+    color: var(--dark);
+}
+
+.btn-orange:hover {
+    background: #ff906d;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border-color: rgba(255,255,255,0.3);
+    color: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--orange);
+    color: var(--orange);
+}
+
+/* =========================
+   CV LAYOUT
+========================= */
+
+.cv-section {
+    padding: 75px 0;
+}
+
+.cv-layout {
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.cv-sidebar {
+    background: var(--dark);
+    color: white;
+    border-radius: 12px;
+    padding: 30px;
+    position: sticky;
+    top: 100px;
+}
+
+.profile-placeholder {
+    height: 220px;
+    background: linear-gradient(145deg, #373b44, #24272d);
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    border: 1px dashed rgba(255,255,255,0.3);
+    margin-bottom: 28px;
+}
+
+.profile-placeholder .icon {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.profile-placeholder strong {
+    font-size: 13px;
+}
+
+.profile-placeholder small {
+    color: #aeb0b7;
+    font-size: 10px;
+    margin-top: 7px;
+    line-height: 1.6;
+}
+
+.sidebar-name {
+    font-family: var(--heading);
+    font-size: 25px;
+    line-height: 1.2;
+    margin-bottom: 9px;
+}
+
+.sidebar-role {
+    color: var(--orange);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    line-height: 1.7;
+    margin-bottom: 27px;
+}
+
+.sidebar-divider {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    margin: 23px 0;
+}
+
+.sidebar-title {
+    font-family: var(--heading);
+    font-size: 15px;
+    margin-bottom: 17px;
+}
+
+.contact-item {
+    margin-bottom: 16px;
+}
+
+.contact-item span {
+    display: block;
+    color: var(--orange);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.contact-item p,
+.contact-item a {
+    font-size: 11px;
+    color: #d0d1d5;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: var(--orange);
+}
+
+.sidebar-list {
+    list-style: none;
+}
+
+.sidebar-list li {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: #d0d1d5;
+    font-size: 12px;
+    margin-bottom: 13px;
+}
+
+.sidebar-list li::before {
+    content: "✦";
+    color: var(--orange);
+}
+
+/* =========================
+   MAIN CV CONTENT
+========================= */
+
+.cv-main {
+    display: grid;
+    gap: 22px;
+}
+
+.cv-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 25px;
+}
+
+.heading-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff0ea;
+    border-radius: 9px;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.card-heading h2 {
+    font-family: var(--heading);
+    font-size: 21px;
+    letter-spacing: -0.5px;
+}
+
+.profile-text {
+    color: #74767e;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.timeline {
+    position: relative;
+    padding-left: 25px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 7px;
+    bottom: 7px;
+    width: 2px;
+    background: #e9e4dc;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -25px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background: var(--orange);
+    border-radius: 50%;
+    border: 3px solid #fff0ea;
+}
+
+.timeline-date {
+    display: inline-block;
+    color: #f16c43;
+    background: #fff0ea;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 6px 10px;
+    border-radius: 4px;
+    margin-bottom: 9px;
+}
+
+.timeline-item h3 {
+    font-family: var(--heading);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.timeline-item h4 {
+    font-size: 12px;
+    color: #82848a;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.timeline-item p {
+    color: #777981;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.timeline-item ul {
+    padding-left: 18px;
+    margin-top: 10px;
+    color: #777981;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skill-group {
+    margin-bottom: 24px;
+}
+
+.skill-group:last-child {
+    margin-bottom: 0;
+}
+
+.skill-group h3 {
+    font-family: var(--heading);
+    font-size: 14px;
+    margin-bottom: 13px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.skill-tag {
+    padding: 9px 13px;
+    border-radius: 5px;
+    background: #f4f1eb;
+    color: #50525a;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.skill-tag.featured {
+    background: #fff0ea;
+    color: #e45f39;
+}
+
+/* =========================
+   ACHIEVEMENTS
+========================= */
+
+.award-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.award {
+    padding: 18px;
+    background: #f7f5f0;
+    border-radius: 7px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.award-icon {
+    font-size: 23px;
+}
+
+.award h3 {
+    font-family: var(--heading);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.award p {
+    color: #83858b;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* =========================
+   INTERESTS
+========================= */
+
+.interest-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.interest-tag {
+    padding: 11px 15px;
+    border: 1px solid #e9e5dc;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* =========================
+   CV FOOTER
+========================= */
+
+.cv-note {
+    background: var(--dark);
+    color: white;
+    padding: 27px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cv-note p {
+    color: #b7b8be;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #111317;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer p {
+    font-size: 11px;
+    color: #92949a;
+}
+
+.footer a {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 950px) {
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .cv-layout {
+        grid-template-columns: 260px 1fr;
+        gap: 20px;
+    }
+
+    .cv-sidebar {
+        padding: 23px;
+    }
+
+    .cv-card {
+        padding: 24px;
+    }
+}
+
+@media(max-width: 760px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--dark);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 5%;
+        gap: 0;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 13px 0;
+        font-size: 13px;
+    }
+
+    .cv-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cv-sidebar {
+        position: static;
+    }
+
+    .profile-placeholder {
+        max-width: 260px;
+    }
+
+    .page-hero {
+        padding: 60px 0;
+    }
+
+    .page-hero h1 {
+        letter-spacing: -2px;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .award-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cv-card {
+        padding: 21px;
+    }
+
+    .sidebar-name {
+        font-size: 23px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+
+/* =========================
+   PRINT / SAVE AS PDF
+========================= */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    body {
+        background: white;
+        color: #17191d;
+        font-size: 10pt;
+    }
+
+    .navbar,
+    .page-hero,
+    .footer,
+    .no-print,
+    .cv-note {
+        display: none !important;
+    }
+
+    .cv-section {
+        padding: 0;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .cv-layout {
+        grid-template-columns: 235px 1fr;
+        gap: 15px;
+    }
+
+    .cv-sidebar {
+        position: static;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .cv-card,
+    .cv-sidebar,
+    .award,
+    .skill-tag {
+        break-inside: avoid;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .cv-main {
+        gap: 12px;
+    }
+
+    .cv-card {
+        padding: 18px;
+        border: 1px solid #ddd;
+    }
+
+    .profile-text,
+    .timeline-item p,
+    .timeline-item ul {
+        font-size: 9pt;
+    }
+
+    .timeline-item {
+        margin-bottom: 17px;
+    }
+
+    .profile-placeholder {
+        height: 150px;
+        min-height: 150px;
+    }
+
+    a {
+        color: inherit;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header class="navbar">
+
+<div class="container nav-content">
+
+    <a href="index.html" class="logo">
+        TIISO<span>.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+
+        <a href="index.html">Home</a>
+        <a href="cv.html" class="active">My CV</a>
+        <a href="learning-journey.html">My Journey</a>
+        <a href="group-reflection.html">Group Work</a>
+        <a href="skills-projects.html">Skills & Projects</a>
+        <a href="study-resources.html">Study Resources</a>
+        <a href="application-letter.html">Application Letter</a>
+
+    </nav>
+
+</div>
+
+</header>
+
+
+<!-- =========================
+     PAGE HERO
+========================= -->
+
+<section class="page-hero">
+
+<div class="container">
+
+    <div class="page-label">PROFESSIONAL PROFILE / 02</div>
+
+    <h1>
+        My Curriculum<br>
+        <span>Vitae.</span>
+    </h1>
+
+    <p>
+        A summary of my academic background, practical
+        experience, technical abilities, achievements and
+        professional interests. This page reflects the
+        foundation I am building for my future career.
+    </p>
+
+    <div class="hero-buttons no-print">
+
+        <button class="btn btn-orange" onclick="window.print()">
+            ↓ DOWNLOAD / SAVE AS PDF
+        </button>
+
+        <a href="application-letter.html" class="btn btn-outline">
+            VIEW APPLICATION LETTER ↗
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CV CONTENT
+========================= -->
+
+<main class="cv-section">
+
+<div class="container cv-layout">
+
+
+<!-- =========================
+     SIDEBAR
+========================= -->
+
+<aside class="cv-sidebar">
+
+    <div class="profile-placeholder">
+
+        <div class="icon">📷</div>
+
+        <strong>Professional Photograph</strong>
+
+        <small>
+            Replace this placeholder with
+            Tiiso's professional portrait.
+        </small>
+
+    </div>
+
+
+    <h2 class="sidebar-name">
+        Tiiso Dwayne Matseka
+    </h2>
+
+    <p class="sidebar-role">
+        Business Intelligence & Data Analytics Student
+    </p>
+
+
+    <hr class="sidebar-divider">
+
+
+    <h3 class="sidebar-title">Contact Information</h3>
+
+    <div class="contact-item">
+
+        <span>Email</span>
+
+        <a href="mailto:tiisodwaynematseka@gmail.com">
+            tiisodwaynematseka@gmail.com
+        </a>
+
+    </div>
+
+
+    <div class="contact-item">
+
+        <span>Telephone</span>
+
+        <a href="tel:+26778933898">
+            +267 78 933 898
+        </a>
+
+    </div>
+
+
+    <div class="contact-item">
+
+        <span>Location</span>
+
+        <p>Botswana</p>
+
+    </div>
+
+
+    <hr class="sidebar-divider">
+
+
+    <h3 class="sidebar-title">Personal Attributes</h3>
+
+    <ul class="sidebar-list">
+
+        <li>Calm under pressure</li>
+        <li>Hardworking</li>
+        <li>Resilient</li>
+        <li>Persistent</li>
+        <li>Disciplined</li>
+        <li>Ambitious</li>
+
+    </ul>
+
+
+    <hr class="sidebar-divider">
+
+
+    <h3 class="sidebar-title">Career Interest</h3>
+
+    <ul class="sidebar-list">
+
+        <li>Data Analysis</li>
+        <li>Business Intelligence</li>
+        <li>Entrepreneurship</li>
+
+    </ul>
+
+</aside>
+
+
+<!-- =========================
+     MAIN CV
+========================= -->
+
+<div class="cv-main">
+
+
+<!-- PROFESSIONAL PROFILE -->
+
+<section class="cv-card">
+
+    <div class="card-heading">
+
+        <div class="heading-icon">👤</div>
+
+        <h2>Professional Profile</h2>
+
+    </div>
+
+    <p class="profile-text">
+
+        I am a first-year Business Intelligence and Data
+        Analytics student at Botswana Accountancy College,
+        within the Botswana School of Business Sciences.
+
+        I consider myself a calm, hardworking, resilient
+        and persistent individual with an interest in data
+        analysis, technology and entrepreneurship.
+
+        I am passionate about learning new skills and
+        exploring opportunities that contribute to my
+        personal and professional development.
+
+        My experience as an international darts player
+        representing Botswana, alongside my practical
+        agricultural experience, has helped me appreciate
+        discipline, responsibility, focus and determination.
+
+        I aspire to build a career in data analysis,
+        continue my academic development and eventually
+        establish a successful company.
+
+    </p>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section class="cv-card">
+
+    <div class="card-heading">
+
+        <div class="heading-icon">🎓</div>
+
+        <h2>Education & Academic Background</h2>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <span class="timeline-date">
+                2026 – PRESENT
+            </span>
+
+            <h3>Botswana Accountancy College</h3>
+
+            <h4>
+                Business Intelligence and Data Analytics (BIDA)
+                | First Year
+            </h4>
+
+            <p>
+                Currently developing knowledge in data analytics,
+                business processes, computer technology,
+                mathematics, statistics and programming.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <span class="timeline-date">
+                2024 – 2025
+            </span>
+
+            <h3>Mater Spei College</h3>
+
+            <h4>Secondary Education</h4>
+
+            <p>
+                Completed Form 5 studies and obtained
+                the relevant Form 5 certificate.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <span class="timeline-date">
+                2021 – 2023
+            </span>
+
+            <h3>Montsamaisa CJSS</h3>
+
+            <h4>Junior Secondary Education</h4>
+
+            <p>
+                Completed junior secondary education
+                and obtained the Form 3 certificate.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section class="cv-card">
+
+    <div class="card-heading">
+
+        <div class="heading-icon">💼</div>
+
+        <h2>Work & Practical Experience</h2>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <span class="timeline-date">
+                PRACTICAL EXPERIENCE
+            </span>
+
+            <h3>Farm Assistant</h3>
+
+            <h4>Family Agricultural Farm</h4>
+
+            <p>
+                Gained practical experience through
+                participation in agricultural activities
+                at my father's farm.
+            </p>
+
+            <ul>
+
+                <li>
+                    Assisting with ploughing and
+                    land preparation.
+                </li>
+
+                <li>
+                    Participating in crop watering
+                    and general maintenance.
+                </li>
+
+                <li>
+                    Assisting with fertiliser application.
+                </li>
+
+                <li>
+                    Developing practical knowledge
+                    of agricultural activities.
+                </li>
+
+                <li>
+                    Building responsibility, consistency
+                    and a strong work ethic.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TECHNICAL SKILLS -->
+
+<section class="cv-card">
+
+    <div class="card-heading">
+
+        <div class="heading-icon">💻</div>
+
+        <h2>Technical Skills</h2>
+
+    </div>
+
+
+    <div class="skill-group">
+
+        <h3>Data & Database Technologies</h3>
+
+        <div class="skill-tags">
+
+            <span class="skill-tag featured">SQL</span>
+
+            <span class="skill-tag featured">Python</span>
+
+            <span class="skill-tag">Database Fundamentals</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="skill-group">
+
+        <h3>Data Analysis & Visualisation</h3>
+
+        <div class="skill-tags">
+
+            <span class="skill-tag featured">Microsoft Excel</span>
+
+            <span class="skill-tag featured">Power BI</span>
+
+            <span class="skill-tag">Data Visualisation</span>
+
+            <span class="skill-tag">Dashboard Development</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="skill-group">
+
+        <h3>Agricultural Skills</h3>
+
+        <div class="skill-tags">
+
+            <span class="skill-tag">Ploughing</span>
+
+            <span class="skill-tag">Watering</span>
+
+            <span class="skill-tag">Fertiliser Application</span>
+
+            <span class="skill-tag">Land Preparation</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="skill-group">
+
+        <h3>Personal & Professional Skills</h3>
+
+        <div class="skill-tags">
+
+            <span class="skill-tag">Discipline</span>
+
+            <span class="skill-tag">Persistence</span>
+
+            <span class="skill-tag">Resilience</span>
+
+            <span class="skill-tag">Hard Work</span>
+
+            <span class="skill-tag">Determination</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+
+<section class="cv-card">
+
+    <div class="card-heading">
+
+        <div class="heading-icon">🏆</div>
+
+        <h2>Achievements & Recognition</h2>
+
+    </div>
+
+
+    <div class="award-grid">
+
+        <div class="award">
+
+            <div class="award-icon">🥇</div>
+
+            <div>
+
+                <h3>Gold Medal</h3>
+
+                <p>
+                    AUSS Region Games – 2023
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="award">
+
+            <div class="award-icon">🥈</div>
+
+            <div>
+
+                <h3>Silver Medal</h3>
+
+                <p>
+                    AUSS Region Games – 2023
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="award">
+
+            <div class="award-icon">🏆</div>
+
+            <div>
+
+                <h3>Competition Trophy</h3>
+
+                <p>
+                    AUSS Region Games – 2023
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="award">
+
+            <div class="award-icon">⭐</div>
+
+            <div>
+
+                <h3>Best Athlete Certificate</h3>
+
+                <p>
+                    2023
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="award">
+
+            <div class="award-icon">🇧🇼</div>
+
+            <div>
+
+                <h3>National Team Qualification</h3>
+
+                <p>
+                    Botswana Darts – 2024
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="award">
+
+            <div class="award-icon">🌍</div>
+
+            <div>
+
+                <h3>International Representation</h3>
+
+                <p>
+                    International Darts Player
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INTERESTS -->
+
+<section class="cv-card">
+
+    <div class="card-heading">
+
+        <div class="heading-icon">⚡</div>
+
+        <h2>Interests & Activities</h2>
+
+    </div>
+
+
+    <div class="interest-tags">
+
+        <span class="interest-tag">🎯 International Darts</span>
+
+        <span class="interest-tag">🏊 Swimming</span>
+
+        <span class="interest-tag">⚽ Football</span>
+
+        <span class="interest-tag">📊 Data Analysis</span>
+
+        <span class="interest-tag">💡 Entrepreneurship</span>
+
+        <span class="interest-tag">💻 Technology</span>
+
+    </div>
+
+</section>
+
+
+<!-- CAREER OBJECTIVE -->
+
+<section class="cv-note">
+
+    <h2 style="font-family:var(--heading);font-size:20px;margin-bottom:12px;">
+        Looking Ahead
+    </h2>
+
+    <p>
+        My objective is to develop the academic knowledge,
+        technical abilities and practical experience required
+        to contribute meaningfully to the data and business
+        intelligence industry while building towards my
+        long-term entrepreneurial ambitions.
+    </p>
+
+</section>
+
+
+</div>
+
+</div>
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+<div class="container footer-content">
+
+    <p>
+        © <span id="currentYear"></span>
+        Tiiso Dwayne Matseka.
+    </p>
+
+    <a href="index.html">
+        ← Back to homepage
+    </a>
+
+</div>
+
+</footer>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+// CLOSE MOBILE MENU
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("open");
+
+        menuToggle.textContent = "☰";
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+// CURRENT YEAR
+
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
