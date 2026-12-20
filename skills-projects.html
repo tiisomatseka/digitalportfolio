@@ -16,10 +16,6 @@
 
 <style>
 
-/* =========================
-   GLOBAL STYLES
-========================= */
-
 :root {
     --dark: #17191d;
     --dark-soft: #24272d;
@@ -61,9 +57,7 @@ button {
     margin: auto;
 }
 
-/* =========================
-   NAVIGATION
-========================= */
+/* NAVIGATION */
 
 .navbar {
     background: var(--dark);
@@ -113,14 +107,15 @@ button {
 .menu-toggle {
     display: none;
     background: none;
-    border: none;
+    border: 1px solid rgba(255,255,255,0.25);
     color: white;
-    font-size: 27px;
+    padding: 7px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
 }
 
-/* =========================
-   HERO
-========================= */
+/* HERO */
 
 .hero {
     background: var(--dark);
@@ -216,9 +211,7 @@ button {
     color: var(--orange);
 }
 
-/* =========================
-   INTRODUCTION
-========================= */
+/* INTRODUCTION */
 
 .intro-section {
     padding: 75px 0 30px;
@@ -264,7 +257,7 @@ button {
 }
 
 .intro-visual::after {
-    content: "</>";
+    content: "";
     position: absolute;
     right: 15px;
     bottom: -35px;
@@ -294,13 +287,7 @@ button {
     color: var(--orange);
 }
 
-/* =========================
-   SKILLS OVERVIEW
-========================= */
-
-.skills-section {
-    padding: 65px 0 80px;
-}
+/* SECTION HEADINGS */
 
 .section-heading {
     margin-bottom: 35px;
@@ -328,6 +315,12 @@ button {
     margin-top: 13px;
 }
 
+/* TECHNICAL SKILLS */
+
+.skills-section {
+    padding: 65px 0 80px;
+}
+
 .skill-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -350,12 +343,8 @@ button {
 .skill-icon {
     width: 49px;
     height: 49px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
     background: #fff0ea;
     border-radius: 10px;
-    font-size: 22px;
     margin-bottom: 20px;
 }
 
@@ -383,9 +372,7 @@ button {
     text-transform: uppercase;
 }
 
-/* =========================
-   FILTERS
-========================= */
+/* PROJECT FILTERS */
 
 .projects-section {
     background: white;
@@ -417,9 +404,7 @@ button {
     color: white;
 }
 
-/* =========================
-   PROJECT CARDS
-========================= */
+/* PROJECT CARDS */
 
 .project-grid {
     display: grid;
@@ -444,47 +429,49 @@ button {
     display: none;
 }
 
+/* PROJECT IMAGE CONTAINER */
+
 .project-visual {
-    min-height: 225px;
+    height: 240px;
+    min-height: 0;
     background: linear-gradient(140deg, #282c34, #17191d);
     color: white;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 25px;
     position: relative;
+    overflow: hidden;
     border-bottom: 1px solid var(--border);
+    padding: 0;
 }
 
-.project-visual .project-symbol {
-    font-family: var(--heading);
-    font-size: 48px;
-    font-weight: 800;
-    color: var(--orange);
-    margin-bottom: 12px;
+/* PROJECT IMAGES */
+
+.project-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
 }
 
-.project-visual strong {
-    font-size: 13px;
-}
-
-.project-visual small {
-    color: #b7b8be;
-    font-size: 10px;
-    margin-top: 8px;
+.project-card:hover .project-visual img {
+    transform: scale(1.04);
 }
 
 .project-visual .visual-number {
     position: absolute;
     top: 17px;
     left: 18px;
-    color: rgba(255,255,255,0.45);
+    color: white;
+    background: rgba(23,25,29,0.75);
+    padding: 7px 10px;
+    border-radius: 3px;
     font-family: var(--heading);
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 800;
+    z-index: 2;
 }
+
+/* PROJECT CONTENT */
 
 .project-content {
     padding: 26px;
@@ -527,9 +514,7 @@ button {
     font-weight: 700;
 }
 
-/* =========================
-   PROJECT NOTE
-========================= */
+/* PROJECT NOTE */
 
 .project-note {
     margin-top: 25px;
@@ -545,9 +530,7 @@ button {
     line-height: 1.8;
 }
 
-/* =========================
-   WORKING PROCESS
-========================= */
+/* WORKING PROCESS */
 
 .process-section {
     padding: 85px 0;
@@ -586,9 +569,7 @@ button {
     line-height: 1.8;
 }
 
-/* =========================
-   SOFT SKILLS
-========================= */
+/* PERSONAL SKILLS */
 
 .personal-section {
     background: var(--dark);
@@ -613,13 +594,6 @@ button {
     padding: 24px;
 }
 
-.personal-card span {
-    display: block;
-    color: var(--orange);
-    font-size: 23px;
-    margin-bottom: 14px;
-}
-
 .personal-card h3 {
     font-family: var(--heading);
     font-size: 16px;
@@ -632,9 +606,7 @@ button {
     line-height: 1.8;
 }
 
-/* =========================
-   FUTURE GOALS
-========================= */
+/* FUTURE GOALS */
 
 .future-section {
     padding: 80px 0;
@@ -690,9 +662,7 @@ button {
     line-height: 1.8;
 }
 
-/* =========================
-   CLOSING
-========================= */
+/* CLOSING */
 
 .closing-section {
     background: var(--dark);
@@ -740,9 +710,7 @@ button {
     background: #ff906d;
 }
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 .footer {
     background: #111317;
@@ -769,9 +737,7 @@ button {
     font-weight: 700;
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
+/* RESPONSIVE */
 
 @media(max-width: 950px) {
 
@@ -845,6 +811,10 @@ button {
         grid-template-columns: 1fr;
     }
 
+    .project-visual {
+        height: 230px;
+    }
+
 }
 
 @media(max-width: 480px) {
@@ -872,11 +842,13 @@ button {
         width: 100%;
     }
 
+    .project-visual {
+        height: 205px;
+    }
+
 }
 
-/* =========================
-   PRINT
-========================= */
+/* PRINT */
 
 @media print {
 
@@ -936,9 +908,7 @@ button {
 
 <body>
 
-<!-- =========================
-     NAVIGATION
-========================= -->
+<!-- NAVIGATION -->
 
 <header class="navbar">
 
@@ -949,9 +919,9 @@ button {
     </a>
 
     <button class="menu-toggle" id="menuToggle"
-            aria-label="Open navigation menu"
+            aria-label="Toggle navigation menu"
             aria-expanded="false">
-        ☰
+        MENU
     </button>
 
     <nav class="nav-links" id="navLinks">
@@ -970,10 +940,7 @@ button {
 
 </header>
 
-
-<!-- =========================
-     HERO
-========================= -->
+<!-- HERO -->
 
 <section class="hero">
 
@@ -998,11 +965,11 @@ button {
     <div class="hero-buttons">
 
         <a href="#projects" class="btn btn-orange">
-            EXPLORE MY PROJECTS ↓
+            EXPLORE MY PROJECTS
         </a>
 
         <a href="cv.html" class="btn btn-outline">
-            VIEW MY CV ↗
+            VIEW MY CV
         </a>
 
     </div>
@@ -1011,10 +978,7 @@ button {
 
 </section>
 
-
-<!-- =========================
-     INTRODUCTION
-========================= -->
+<!-- INTRODUCTION -->
 
 <section class="intro-section">
 
@@ -1048,7 +1012,6 @@ button {
 
     </div>
 
-
     <div class="intro-visual">
 
         <div class="visual-top">
@@ -1062,7 +1025,7 @@ button {
             <div><span class="highlight">04.</span> Improve the result</div>
             <br>
             <div style="color:var(--orange);">
-                // Progress through practice.
+                Progress through practice.
             </div>
         </div>
 
@@ -1072,10 +1035,7 @@ button {
 
 </section>
 
-
-<!-- =========================
-     TECHNICAL SKILLS
-========================= -->
+<!-- TECHNICAL SKILLS -->
 
 <section class="skills-section">
 
@@ -1097,85 +1057,51 @@ button {
 
     </div>
 
-
     <div class="skill-grid">
 
-
         <div class="skill-card">
-
             <div class="skill-icon"></div>
-
             <h3>SQL</h3>
-
             <p>
                 Learning how to work with databases,
                 retrieve information and use queries
                 to organise and manage data.
             </p>
-
-            <span class="skill-status">
-                Developing Skill
-            </span>
-
+            <span class="skill-status">Developing Skill</span>
         </div>
 
-
         <div class="skill-card">
-
             <div class="skill-icon"></div>
-
             <h3>Python</h3>
-
             <p>
                 Developing programming fundamentals,
                 logical thinking and problem-solving
                 through code.
             </p>
-
-            <span class="skill-status">
-                Developing Skill
-            </span>
-
+            <span class="skill-status">Developing Skill</span>
         </div>
 
-
         <div class="skill-card">
-
             <div class="skill-icon"></div>
-
             <h3>Microsoft Excel</h3>
-
             <p>
                 Exploring spreadsheets, data organisation,
                 formulas and methods of analysing
                 information.
             </p>
-
-            <span class="skill-status">
-                Developing Skill
-            </span>
-
+            <span class="skill-status">Developing Skill</span>
         </div>
 
-
         <div class="skill-card">
-
             <div class="skill-icon"></div>
-
             <h3>Power BI</h3>
-
             <p>
                 Exploring data visualisation and
                 dashboard development to communicate
                 information clearly.
             </p>
-
-            <span class="skill-status">
-                Developing Skill
-            </span>
-
+            <span class="skill-status">Developing Skill</span>
         </div>
-
 
     </div>
 
@@ -1183,10 +1109,7 @@ button {
 
 </section>
 
-
-<!-- =========================
-     PROJECT SHOWCASE
-========================= -->
+<!-- PROJECT SHOWCASE -->
 
 <section class="projects-section" id="projects">
 
@@ -1209,69 +1132,51 @@ button {
 
     </div>
 
-
-    <!-- PROJECT FILTERS -->
-
     <div class="filter-bar">
 
-        <button class="filter-btn active"
-                data-filter="all">
+        <button class="filter-btn active" data-filter="all">
             All Areas
         </button>
 
-        <button class="filter-btn"
-                data-filter="database">
+        <button class="filter-btn" data-filter="database">
             SQL & Databases
         </button>
 
-        <button class="filter-btn"
-                data-filter="programming">
+        <button class="filter-btn" data-filter="programming">
             Programming
         </button>
 
-        <button class="filter-btn"
-                data-filter="analytics">
+        <button class="filter-btn" data-filter="analytics">
             Data Analysis
         </button>
 
-        <button class="filter-btn"
-                data-filter="visualisation">
+        <button class="filter-btn" data-filter="visualisation">
             Visualisation
         </button>
 
     </div>
 
-
-    <!-- PROJECT CARDS -->
-
     <div class="project-grid">
-
 
         <!-- SQL PROJECT -->
 
-        <article class="project-card"
-                 data-category="database">
+        <article class="project-card" data-category="database">
 
             <div class="project-visual">
 
                 <span class="visual-number">PROJECT 01</span>
 
-                <div class="project-symbol">SQL</div>
-
-                <strong>Database Querying</strong>
-
-                <small>
-                    <img src="images/sql.jpg"
-                    alt="Tiiso's SQL">
-                </small>
+                <img
+                    src="images/sql.jpg"
+                    alt="Tiiso's SQL project screenshot"
+                    loading="lazy"
+                >
 
             </div>
 
             <div class="project-content">
 
-                <div class="project-category">
-                    DATABASE TECHNOLOGY
-                </div>
+                <div class="project-category">DATABASE TECHNOLOGY</div>
 
                 <h3>SQL & Database Practice</h3>
 
@@ -1292,32 +1197,25 @@ button {
 
         </article>
 
-
         <!-- PYTHON PROJECT -->
 
-        <article class="project-card"
-                 data-category="programming">
+        <article class="project-card" data-category="programming">
 
             <div class="project-visual">
 
                 <span class="visual-number">PROJECT 02</span>
 
-                <div class="project-symbol">Py</div>
-
-                <strong>Programming Practice</strong>
-
-                <small>
-                    <img src="images/python.jpg"
-                    alt="Tiiso's Python Programme">
-                </small>
+                <img
+                    src="images/python.jpg"
+                    alt="Tiiso's Python programming project"
+                    loading="lazy"
+                >
 
             </div>
 
             <div class="project-content">
 
-                <div class="project-category">
-                    PROGRAMMING
-                </div>
+                <div class="project-category">PROGRAMMING</div>
 
                 <h3>Python Fundamentals</h3>
 
@@ -1338,32 +1236,25 @@ button {
 
         </article>
 
-
         <!-- EXCEL PROJECT -->
 
-        <article class="project-card"
-                 data-category="analytics">
+        <article class="project-card" data-category="analytics">
 
             <div class="project-visual">
 
                 <span class="visual-number">PROJECT 03</span>
 
-                <div class="project-symbol">XLS</div>
-
-                <strong>Spreadsheet Analysis</strong>
-
-                <small>
-                    <img src="images/excel.jpg"
-                     alt="Tiiso's Excel dashboard">
-                </small>
+                <img
+                    src="images/excel.jpg"
+                    alt="Tiiso's Excel dashboard"
+                    loading="lazy"
+                >
 
             </div>
 
             <div class="project-content">
 
-                <div class="project-category">
-                    DATA ANALYSIS
-                </div>
+                <div class="project-category">DATA ANALYSIS</div>
 
                 <h3>Microsoft Excel Practice</h3>
 
@@ -1384,32 +1275,25 @@ button {
 
         </article>
 
-
         <!-- POWER BI PROJECT -->
 
-        <article class="project-card"
-                 data-category="visualisation">
+        <article class="project-card" data-category="visualisation">
 
             <div class="project-visual">
 
                 <span class="visual-number">PROJECT 04</span>
 
-                <div class="project-symbol">BI</div>
-
-                <strong>Power BI Dashboard</strong>
-
-                <small>
-                    <img src="images/powerbi.jpg"
-                     alt="Tiiso's Power BI dashboard">
-                </small>
+                <img
+                    src="images/powerbi.jpg"
+                    alt="Tiiso's Power BI dashboard"
+                    loading="lazy"
+                >
 
             </div>
 
             <div class="project-content">
 
-                <div class="project-category">
-                    DATA VISUALISATION
-                </div>
+                <div class="project-category">DATA VISUALISATION</div>
 
                 <h3>Power BI Dashboard Development</h3>
 
@@ -1430,9 +1314,7 @@ button {
 
         </article>
 
-
     </div>
-
 
     <div class="project-note">
 
@@ -1452,10 +1334,7 @@ button {
 
 </section>
 
-
-<!-- =========================
-     PROBLEM-SOLVING PROCESS
-========================= -->
+<!-- PROBLEM-SOLVING PROCESS -->
 
 <section class="process-section">
 
@@ -1477,68 +1356,46 @@ button {
 
     </div>
 
-
     <div class="process-grid">
 
-
         <div class="process-card">
-
             <div class="process-number">01</div>
-
             <h3>Understand</h3>
-
             <p>
                 Identify the problem, understand the
                 requirements and determine what
                 information is needed.
             </p>
-
         </div>
 
-
         <div class="process-card">
-
             <div class="process-number">02</div>
-
             <h3>Investigate</h3>
-
             <p>
                 Explore possible solutions, research
                 relevant concepts and identify
                 appropriate tools.
             </p>
-
         </div>
 
-
         <div class="process-card">
-
             <div class="process-number">03</div>
-
             <h3>Apply</h3>
-
             <p>
                 Use the knowledge and tools available
                 to work towards a practical solution.
             </p>
-
         </div>
 
-
         <div class="process-card">
-
             <div class="process-number">04</div>
-
             <h3>Improve</h3>
-
             <p>
                 Review the result, identify mistakes
                 and make improvements through
                 continuous practice.
             </p>
-
         </div>
-
 
     </div>
 
@@ -1546,10 +1403,7 @@ button {
 
 </section>
 
-
-<!-- =========================
-     PERSONAL SKILLS
-========================= -->
+<!-- PERSONAL SKILLS -->
 
 <section class="personal-section">
 
@@ -1571,98 +1425,60 @@ button {
 
     </div>
 
-
     <div class="personal-grid">
 
-
         <div class="personal-card">
-
-            <span>◈</span>
-
             <h3>Resilience</h3>
-
             <p>
                 Remaining determined when faced
                 with difficult tasks and continuing
                 to learn from challenges.
             </p>
-
         </div>
 
-
         <div class="personal-card">
-
-            <span>✦</span>
-
             <h3>Discipline</h3>
-
             <p>
                 Staying committed to responsibilities,
                 preparation and consistent improvement.
             </p>
-
         </div>
 
-
         <div class="personal-card">
-
-            <span>◎</span>
-
             <h3>Persistence</h3>
-
             <p>
                 Continuing to work towards goals
                 even when progress requires patience
                 and repeated effort.
             </p>
-
         </div>
 
-
         <div class="personal-card">
-
-            <span>⌘</span>
-
             <h3>Problem-Solving</h3>
-
             <p>
                 Approaching challenges thoughtfully
                 and exploring different ways
                 to find solutions.
             </p>
-
         </div>
 
-
         <div class="personal-card">
-
-            <span>↗</span>
-
             <h3>Ambition</h3>
-
             <p>
                 Setting meaningful goals and
                 remaining motivated to develop
                 new abilities.
             </p>
-
         </div>
 
-
         <div class="personal-card">
-
-            <span>◇</span>
-
             <h3>Adaptability</h3>
-
             <p>
                 Being open to new ideas, learning
                 unfamiliar tools and adjusting
                 to different situations.
             </p>
-
         </div>
-
 
     </div>
 
@@ -1670,10 +1486,7 @@ button {
 
 </section>
 
-
-<!-- =========================
-     FUTURE GOALS
-========================= -->
+<!-- FUTURE GOALS -->
 
 <section class="future-section">
 
@@ -1709,7 +1522,6 @@ button {
 
         </div>
 
-
         <div class="future-highlight">
 
             <strong>Keep Building.</strong>
@@ -1727,10 +1539,7 @@ button {
 
 </section>
 
-
-<!-- =========================
-     CLOSING
-========================= -->
+<!-- CLOSING -->
 
 <section class="closing-section">
 
@@ -1752,7 +1561,7 @@ button {
         </p>
 
         <a href="application-letter.html" class="next-link">
-            VIEW MY INDUSTRIAL ATTACHMENT APPLICATION →
+            VIEW MY INDUSTRIAL ATTACHMENT APPLICATION
         </a>
 
     </div>
@@ -1761,10 +1570,7 @@ button {
 
 </section>
 
-
-<!-- =========================
-     FOOTER
-========================= -->
+<!-- FOOTER -->
 
 <footer class="footer">
 
@@ -1776,17 +1582,14 @@ button {
     </p>
 
     <a href="index.html">
-        ← Back to homepage
+        Back to homepage
     </a>
 
 </div>
 
 </footer>
 
-
-<!-- =========================
-     JAVASCRIPT
-========================= -->
+<!-- JAVASCRIPT -->
 
 <script>
 
@@ -1801,7 +1604,7 @@ menuToggle.addEventListener("click", function() {
 
     menuToggle.setAttribute("aria-expanded", isOpen);
 
-    menuToggle.textContent = isOpen ? "✕" : "☰";
+    menuToggle.textContent = isOpen ? "CLOSE" : "MENU";
 
 });
 
@@ -1811,14 +1614,13 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 
         navLinks.classList.remove("open");
 
-        menuToggle.textContent = "☰";
+        menuToggle.textContent = "MENU";
 
         menuToggle.setAttribute("aria-expanded", "false");
 
     });
 
 });
-
 
 // PROJECT FILTER
 
@@ -1859,7 +1661,6 @@ filterButtons.forEach(button => {
     });
 
 });
-
 
 // CURRENT YEAR
 
