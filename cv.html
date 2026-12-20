@@ -115,7 +115,9 @@ button {
     background: none;
     border: none;
     color: white;
-    font-size: 27px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
 
 /* =========================
@@ -244,34 +246,31 @@ button {
     top: 100px;
 }
 
+/* PROFILE PHOTOGRAPH */
+
 .profile-placeholder {
-    height: 220px;
-    background: linear-gradient(145deg, #373b44, #24272d);
+    width: 100%;
+    height: 280px;
+    background: #24272d;
     border-radius: 9px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 20px;
-    border: 1px dashed rgba(255,255,255,0.3);
+    overflow: hidden;
     margin-bottom: 28px;
+    border: none;
+    padding: 0;
 }
 
-.profile-placeholder .icon {
-    font-size: 45px;
-    margin-bottom: 12px;
+.profile-placeholder img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 9px;
+    transition: transform 0.4s ease;
 }
 
-.profile-placeholder strong {
-    font-size: 13px;
-}
-
-.profile-placeholder small {
-    color: #aeb0b7;
-    font-size: 10px;
-    margin-top: 7px;
-    line-height: 1.6;
+.profile-placeholder img:hover {
+    transform: scale(1.04);
 }
 
 .sidebar-name {
@@ -342,8 +341,12 @@ button {
 }
 
 .sidebar-list li::before {
-    content: "✦";
-    color: var(--orange);
+    content: "";
+    width: 6px;
+    height: 6px;
+    min-width: 6px;
+    background: var(--orange);
+    border-radius: 50%;
 }
 
 /* =========================
@@ -367,18 +370,6 @@ button {
     align-items: center;
     gap: 13px;
     margin-bottom: 25px;
-}
-
-.heading-icon {
-    width: 42px;
-    height: 42px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #fff0ea;
-    border-radius: 9px;
-    font-size: 19px;
-    flex-shrink: 0;
 }
 
 .card-heading h2 {
@@ -524,10 +515,6 @@ button {
     align-items: flex-start;
 }
 
-.award-icon {
-    font-size: 23px;
-}
-
 .award h3 {
     font-family: var(--heading);
     font-size: 13px;
@@ -610,6 +597,7 @@ button {
 ========================= */
 
 @media(max-width: 950px) {
+
     .nav-links {
         gap: 13px;
     }
@@ -629,6 +617,10 @@ button {
 
     .cv-card {
         padding: 24px;
+    }
+
+    .profile-placeholder {
+        height: 250px;
     }
 }
 
@@ -669,7 +661,11 @@ button {
     }
 
     .profile-placeholder {
-        max-width: 260px;
+        width: 100%;
+        max-width: 280px;
+        height: 300px;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .page-hero {
@@ -702,6 +698,11 @@ button {
 
     .btn {
         width: 100%;
+    }
+
+    .profile-placeholder {
+        height: 280px;
+        max-width: 260px;
     }
 }
 
@@ -782,6 +783,10 @@ button {
         min-height: 150px;
     }
 
+    .profile-placeholder img {
+        object-fit: cover;
+    }
+
     a {
         color: inherit;
     }
@@ -807,7 +812,7 @@ button {
     <button class="menu-toggle" id="menuToggle"
             aria-label="Open navigation menu"
             aria-expanded="false">
-        ☰
+        MENU
     </button>
 
     <nav class="nav-links" id="navLinks">
@@ -852,11 +857,11 @@ button {
     <div class="hero-buttons no-print">
 
         <button class="btn btn-orange" onclick="window.print()">
-            ↓ DOWNLOAD / SAVE AS PDF
+            DOWNLOAD / SAVE AS PDF
         </button>
 
         <a href="application-letter.html" class="btn btn-outline">
-            VIEW APPLICATION LETTER 
+            VIEW APPLICATION LETTER
         </a>
 
     </div>
@@ -882,9 +887,8 @@ button {
 <aside class="cv-sidebar">
 
     <div class="profile-placeholder">
-<img src="images/tiiso2.JPG"
-     
-
+        <img src="images/tiiso2.JPG"
+             alt="Tiiso Dwayne Matseka">
     </div>
 
 
@@ -978,10 +982,7 @@ button {
 <section class="cv-card">
 
     <div class="card-heading">
-
-
         <h2>Professional Profile</h2>
-
     </div>
 
     <p class="profile-text">
@@ -1017,9 +1018,7 @@ button {
 <section class="cv-card">
 
     <div class="card-heading">
-
         <h2>Education & Academic Background</h2>
-
     </div>
 
 
@@ -1092,10 +1091,7 @@ button {
 <section class="cv-card">
 
     <div class="card-heading">
-
-
         <h2>Work & Practical Experience</h2>
-
     </div>
 
 
@@ -1157,9 +1153,7 @@ button {
 <section class="cv-card">
 
     <div class="card-heading">
-
         <h2>Technical Skills</h2>
-
     </div>
 
 
@@ -1170,9 +1164,7 @@ button {
         <div class="skill-tags">
 
             <span class="skill-tag featured">SQL</span>
-
             <span class="skill-tag featured">Python</span>
-
             <span class="skill-tag">Database Fundamentals</span>
 
         </div>
@@ -1187,11 +1179,8 @@ button {
         <div class="skill-tags">
 
             <span class="skill-tag featured">Microsoft Excel</span>
-
             <span class="skill-tag featured">Power BI</span>
-
             <span class="skill-tag">Data Visualisation</span>
-
             <span class="skill-tag">Dashboard Development</span>
 
         </div>
@@ -1206,11 +1195,8 @@ button {
         <div class="skill-tags">
 
             <span class="skill-tag">Ploughing</span>
-
             <span class="skill-tag">Watering</span>
-
             <span class="skill-tag">Fertiliser Application</span>
-
             <span class="skill-tag">Land Preparation</span>
 
         </div>
@@ -1225,13 +1211,9 @@ button {
         <div class="skill-tags">
 
             <span class="skill-tag">Discipline</span>
-
             <span class="skill-tag">Persistence</span>
-
             <span class="skill-tag">Resilience</span>
-
             <span class="skill-tag">Hard Work</span>
-
             <span class="skill-tag">Determination</span>
 
         </div>
@@ -1246,107 +1228,57 @@ button {
 <section class="cv-card">
 
     <div class="card-heading">
-
-
         <h2>Achievements & Recognition</h2>
-
     </div>
 
 
     <div class="award-grid">
 
         <div class="award">
-
-
             <div>
-
                 <h3>Gold Medal</h3>
-
-                <p>
-                    AUSS Region Games – 2023
-                </p>
-
+                <p>AUSS Region Games – 2023</p>
             </div>
-
         </div>
 
 
         <div class="award">
-
-
             <div>
-
                 <h3>Silver Medal</h3>
-
-                <p>
-                    AUSS Region Games – 2023
-                </p>
-
+                <p>AUSS Region Games – 2023</p>
             </div>
-
         </div>
 
 
         <div class="award">
-
-
             <div>
-
                 <h3>Competition Trophy</h3>
-
-                <p>
-                    AUSS Region Games – 2023
-                </p>
-
+                <p>AUSS Region Games – 2023</p>
             </div>
-
         </div>
 
 
-        <div>
-
+        <div class="award">
             <div>
-
                 <h3>Best Athlete Certificate</h3>
-
-                <p>
-                    2023
-                </p>
-
+                <p>2023</p>
             </div>
-
         </div>
 
 
         <div class="award">
-
-
             <div>
-
                 <h3>National Team Qualification</h3>
-
-                <p>
-                    Botswana Darts – 2024
-                </p>
-
+                <p>Botswana Darts – 2024</p>
             </div>
-
         </div>
 
 
         <div class="award">
-
-
             <div>
-
                 <h3>International Representation</h3>
-
-                <p>
-                    International Darts Player
-                </p>
-
+                <p>International Darts Player</p>
             </div>
-
         </div>
 
     </div>
@@ -1359,26 +1291,18 @@ button {
 <section class="cv-card">
 
     <div class="card-heading">
-
-
         <h2>Interests & Activities</h2>
-
     </div>
 
 
     <div class="interest-tags">
 
-        <span class="interest-tag"> International Darts</span>
-
-        <span class="interest-tag"> Swimming</span>
-
-        <span class="interest-tag"> Football</span>
-
-        <span class="interest-tag"> Data Analysis</span>
-
-        <span class="interest-tag"> Entrepreneurship</span>
-
-        <span class="interest-tag"> Technology</span>
+        <span class="interest-tag">International Darts</span>
+        <span class="interest-tag">Swimming</span>
+        <span class="interest-tag">Football</span>
+        <span class="interest-tag">Data Analysis</span>
+        <span class="interest-tag">Entrepreneurship</span>
+        <span class="interest-tag">Technology</span>
 
     </div>
 
@@ -1425,7 +1349,7 @@ button {
     </p>
 
     <a href="index.html">
-        ← Back to homepage
+        Back to homepage
     </a>
 
 </div>
@@ -1450,7 +1374,7 @@ menuToggle.addEventListener("click", function() {
 
     menuToggle.setAttribute("aria-expanded", isOpen);
 
-    menuToggle.textContent = isOpen ? "✕" : "☰";
+    menuToggle.textContent = isOpen ? "CLOSE" : "MENU";
 
 });
 
@@ -1462,7 +1386,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 
         navLinks.classList.remove("open");
 
-        menuToggle.textContent = "☰";
+        menuToggle.textContent = "MENU";
 
         menuToggle.setAttribute("aria-expanded", "false");
 
