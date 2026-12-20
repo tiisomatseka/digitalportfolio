@@ -1,0 +1,634 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional email template by Tiiso Dwayne Matseka.">
+  <title>Professional Email | Tiiso Dwayne Matseka</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #111315;
+      --surface: #1a1d20;
+      --surface-light: #22272b;
+      --text: #f4f1e9;
+      --muted: #a4aaa9;
+      --orange: #f28b45;
+      --blue: #8bb8d8;
+      --border: rgba(255,255,255,.1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    nav {
+      border-bottom: 1px solid var(--border);
+      background: rgba(17,19,21,.96);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -1px;
+      white-space: nowrap;
+    }
+
+    .logo span { color: var(--orange); }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 12px;
+      transition: .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--orange); }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+
+    .hero {
+      padding: 100px 0 65px;
+      max-width: 800px;
+    }
+
+    .eyebrow {
+      color: var(--orange);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      letter-spacing: -3px;
+      margin-bottom: 22px;
+    }
+
+    h1 span { color: var(--orange); }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 16px;
+    }
+
+    .section {
+      padding: 35px 0 100px;
+    }
+
+    .email-layout {
+      display: grid;
+      grid-template-columns: 1.5fr .8fr;
+      gap: 35px;
+      align-items: start;
+    }
+
+    .email-card {
+      background: #f4f1e9;
+      color: #252729;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 25px 70px rgba(0,0,0,.25);
+    }
+
+    .email-top {
+      background: #e8e4db;
+      padding: 22px 30px;
+      border-bottom: 1px solid #d8d3c9;
+    }
+
+    .email-top small {
+      color: #77766f;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .email-top h2 {
+      font-size: 21px;
+      margin-top: 5px;
+    }
+
+    .email-content {
+      padding: 30px;
+    }
+
+    .email-field {
+      padding: 13px 0;
+      border-bottom: 1px solid #dedbd3;
+      display: grid;
+      grid-template-columns: 85px 1fr;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .email-field strong {
+      color: #77766f;
+      font-weight: 600;
+    }
+
+    .email-field span { overflow-wrap: anywhere; }
+
+    .email-body {
+      padding-top: 28px;
+      font-size: 14px;
+      line-height: 1.9;
+      color: #36393a;
+      white-space: pre-line;
+    }
+
+    .email-body p { margin-bottom: 18px; }
+
+    .signature {
+      margin-top: 28px;
+      border-top: 1px solid #dedbd3;
+      padding-top: 20px;
+    }
+
+    .signature strong {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      color: #202426;
+    }
+
+    .signature span {
+      color: #77766f;
+      font-size: 12px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 9px;
+      padding: 13px 19px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: #17191a;
+    }
+
+    .btn-primary:hover { transform: translateY(-2px); }
+
+    .btn-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .btn-secondary:hover { border-color: var(--orange); }
+
+    .side-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 27px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    .side-card h3 {
+      font-size: 19px;
+      margin-bottom: 13px;
+    }
+
+    .side-card p,
+    .side-card li {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .side-card ul {
+      padding-left: 18px;
+      margin-top: 12px;
+    }
+
+    .side-card li { margin-bottom: 9px; }
+
+    .highlight { color: var(--orange); }
+
+    .note {
+      border-left: 3px solid var(--blue);
+      padding: 13px 15px;
+      background: rgba(139,184,216,.08);
+      border-radius: 0 8px 8px 0;
+      margin-top: 18px;
+    }
+
+    .note p {
+      color: #c4d5df;
+      font-size: 12px;
+    }
+
+    .next-links {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 35px;
+    }
+
+    .next-links a {
+      padding: 13px 17px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .next-links a:hover {
+      color: var(--orange);
+      border-color: var(--orange);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    @media(max-width: 900px) {
+      .email-layout { grid-template-columns: 1fr; }
+    }
+
+    @media(max-width: 760px) {
+      .menu-toggle { display: block; }
+
+      .nav-inner {
+        flex-wrap: wrap;
+        padding: 17px 0;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 13px;
+        padding: 12px 0;
+      }
+
+      .nav-links.open { display: flex; }
+
+      .hero { padding-top: 70px; }
+      .email-content { padding: 22px; }
+      .email-top { padding: 20px 22px; }
+      .email-field { grid-template-columns: 65px 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">TIISO<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="cv.html">CV</a>
+      <a href="learning-journey.html">Learning Journey</a>
+      <a href="group-reflection.html">Group Reflection</a>
+      <a href="skills-projects.html">Skills & Projects</a>
+      <a href="application-letter.html">Application Letter</a>
+      <a href="professional-email.html" class="active">Professional Email</a>
+      <a href="study-resources.html">Study Resources</a>
+    </div>
+  </div>
+</nav>
+
+<header class="container hero">
+  <div class="eyebrow">Communication · Professionalism · Opportunity</div>
+  <h1>Make the first<br>impression <span>count.</span></h1>
+  <p>
+    Professional communication is an important part of entering the workplace.
+    This is an example of how I would introduce myself when applying for an
+    industrial attachment opportunity and submitting my supporting documents.
+  </p>
+</header>
+
+<main class="container section">
+  <div class="email-layout">
+
+    <div>
+      <div class="email-card" id="emailTemplate">
+        <div class="email-top">
+          <small>Professional email template</small>
+          <h2>Industrial Attachment Application</h2>
+        </div>
+
+        <div class="email-content">
+          <div class="email-field">
+            <strong>To</strong>
+            <span>[Recipient's email address]</span>
+          </div>
+
+          <div class="email-field">
+            <strong>From</strong>
+            <span>tiisodwaynematseka@gmail.com</span>
+          </div>
+
+          <div class="email-field">
+            <strong>Subject</strong>
+            <span>Application for Industrial Attachment – Business Intelligence and Data Analytics</span>
+          </div>
+
+          <div class="email-body" id="emailBody">
+            <p>Dear [Recipient's Name / Hiring Manager],</p>
+
+            <p>
+              I hope this email finds you well.
+            </p>
+
+            <p>
+              My name is Tiiso Dwayne Matseka, and I am a first-year
+              Business Intelligence and Data Analytics (BIDA) student
+              at Botswana Accountancy College, under the Botswana School
+              of Business Sciences.
+            </p>
+
+            <p>
+              I am writing to express my interest in an industrial
+              attachment opportunity at your organisation. I am eager
+              to gain practical workplace experience, strengthen my
+              understanding of data analysis and business intelligence,
+              and learn from professionals in the industry.
+            </p>
+
+            <p>
+              Through my studies, I am developing foundational skills
+              in SQL, Python, Microsoft Excel and Power BI. I am
+              hardworking, persistent and willing to learn, and I would
+              value the opportunity to contribute positively while
+              expanding my practical knowledge.
+            </p>
+
+            <p>
+              Please find attached my CV and application letter for
+              your consideration. I would appreciate the opportunity
+              to discuss my application further.
+            </p>
+
+            <p>
+              Thank you for your time and consideration. I look forward
+              to hearing from you.
+            </p>
+
+            <p>Yours faithfully,<br>Tiiso Dwayne Matseka</p>
+          </div>
+
+          <div class="signature">
+            <strong>Tiiso Dwayne Matseka</strong>
+            <span>Business Intelligence and Data Analytics Student</span><br>
+            <span>Botswana Accountancy College</span><br>
+            <span>Phone: +267 78 933 898</span><br>
+            <span>Email: tiisodwaynematseka@gmail.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" id="copyEmail">Copy Email Template ↗</button>
+        <button class="btn btn-secondary" id="printEmail">Print / Save as PDF</button>
+      </div>
+
+      <div class="next-links">
+        <a href="cv.html">← View CV</a>
+        <a href="application-letter.html">View Application Letter</a>
+        <a href="study-resources.html">Next: Study Resources →</a>
+      </div>
+    </div>
+
+    <aside>
+      <div class="side-card">
+        <div class="eyebrow">Before you send</div>
+        <h3>Prepare your email properly.</h3>
+        <p>
+          A professional email should be clear, respectful and direct.
+          Before sending an application, remember to:
+        </p>
+        <ul>
+          <li>Replace the recipient placeholder with the correct name.</li>
+          <li>Use the organisation's correct email address.</li>
+          <li>Check the subject line and spelling.</li>
+          <li>Attach your updated CV.</li>
+          <li>Attach your application letter.</li>
+          <li>Use clear file names for your attachments.</li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <div class="eyebrow">Attachment checklist</div>
+        <h3>Documents to include</h3>
+        <ul>
+          <li>Tiiso-Dwayne-Matseka-CV.pdf</li>
+          <li>Tiiso-Dwayne-Matseka-Application-Letter.pdf</li>
+        </ul>
+        <div class="note">
+          <p>
+            Do not send an email saying documents are attached unless
+            you have actually attached them.
+          </p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="eyebrow">A useful reminder</div>
+        <h3>Keep it professional.</h3>
+        <p>
+          Avoid slang, unnecessary emojis and very long introductions.
+          Make it easy for the recipient to understand who you are,
+          what you are applying for and which documents you have included.
+        </p>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Tiiso Dwayne Matseka</span>
+    <span>Professional communication is part of professional growth.</span>
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  document.getElementById('copyEmail').addEventListener('click', async () => {
+    const emailText = `
+To: [Recipient's email address]
+From: tiisodwaynematseka@gmail.com
+Subject: Application for Industrial Attachment – Business Intelligence and Data Analytics
+
+Dear [Recipient's Name / Hiring Manager],
+
+I hope this email finds you well.
+
+My name is Tiiso Dwayne Matseka, and I am a first-year Business Intelligence and Data Analytics (BIDA) student at Botswana Accountancy College, under the Botswana School of Business Sciences.
+
+I am writing to express my interest in an industrial attachment opportunity at your organisation. I am eager to gain practical workplace experience, strengthen my understanding of data analysis and business intelligence, and learn from professionals in the industry.
+
+Through my studies, I am developing foundational skills in SQL, Python, Microsoft Excel and Power BI. I am hardworking, persistent and willing to learn, and I would value the opportunity to contribute positively while expanding my practical knowledge.
+
+Please find attached my CV and application letter for your consideration. I would appreciate the opportunity to discuss my application further.
+
+Thank you for your time and consideration. I look forward to hearing from you.
+
+Yours faithfully,
+Tiiso Dwayne Matseka
++267 78 933 898
+tiisodwaynematseka@gmail.com
+    `.trim();
+
+    const button = document.getElementById('copyEmail');
+
+    try {
+      await navigator.clipboard.writeText(emailText);
+      button.textContent = 'Copied Successfully ✓';
+      setTimeout(() => {
+        button.textContent = 'Copy Email Template ↗';
+      }, 2200);
+    } catch (error) {
+      const textArea = document.createElement('textarea');
+      textArea.value = emailText;
+      document.body.appendChild(textArea);
+      textArea.select();
+      document.execCommand('copy');
+      textArea.remove();
+      button.textContent = 'Copied ✓';
+      setTimeout(() => {
+        button.textContent = 'Copy Email Template ↗';
+      }, 2200);
+    }
+  });
+
+  document.getElementById('printEmail').addEventListener('click', () => {
+    window.print();
+  });
+</script>
+
+<style>
+  @media print {
+    body {
+      background: white !important;
+      color: #222 !important;
+    }
+
+    nav, footer, .hero, aside, .actions, .next-links {
+      display: none !important;
+    }
+
+    .container {
+      width: 100% !important;
+    }
+
+    .section {
+      padding: 0 !important;
+    }
+
+    .email-layout {
+      display: block !important;
+    }
+
+    .email-card {
+      box-shadow: none !important;
+      border: 1px solid #ddd;
+      border-radius: 0;
+      break-inside: avoid;
+    }
+
+    .email-top {
+      background: #eee !important;
+      print-color-adjust: exact;
+    }
+  }
+</style>
+
+</body>
+</html>
